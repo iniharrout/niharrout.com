@@ -204,6 +204,7 @@ function doodle(name, cls = 'doodle', tone = toneOf(name)) {
 
 // ---- blog cover scenes: a main doodle and a smaller supporting one on a soft panel (480 x 300 canvas)
 const BLOG_ART = {
+  'offline-first-mobile-app-development': ['mobile', 'realtime', 'sky'],
   'paid-pilot-project-before-hiring-a-development-team': ['prototype', 'check', 'sun'],
   'hire-development-team-in-india-from-new-zealand': ['remote', 'access', 'peach'],
   'how-to-measure-ai-roi': ['metrics', 'ai', 'sky'],

@@ -340,8 +340,8 @@
     "date": "2026-11-27"
   },
   "blog/index.html": {
-    "hash": "c668a2a89d7b4623",
-    "date": "2026-12-04"
+    "hash": "ad8513c98dffbdd3",
+    "date": "2026-12-05"
   },
   "blog/inventory-management-software-development/index.html": {
     "hash": "4b91873086aa7e8c",
@@ -403,6 +403,10 @@
     "hash": "d14a4593f74a9828",
     "date": "2026-11-27"
   },
+  "blog/offline-first-mobile-app-development/index.html": {
+    "hash": "0294f60e3f75a559",
+    "date": "2026-12-05"
+  },
   "blog/offshore-development-center/index.html": {
     "hash": "f47459b31733b906",
     "date": "2026-11-22"
@@ -420,48 +424,48 @@
     "date": "2026-11-22"
   },
   "blog/page/10/index.html": {
-    "hash": "3b600b9bad394cf1",
-    "date": "2026-12-04"
+    "hash": "954fec391154a027",
+    "date": "2026-12-05"
   },
   "blog/page/11/index.html": {
-    "hash": "c9534d6e1a44f67e",
-    "date": "2026-12-04"
+    "hash": "f5f450a75f95657a",
+    "date": "2026-12-05"
   },
   "blog/page/12/index.html": {
-    "hash": "897d11a1a50870fc",
-    "date": "2026-12-04"
+    "hash": "2447479f0d09ed3c",
+    "date": "2026-12-05"
   },
   "blog/page/2/index.html": {
-    "hash": "c312faabaeb27bf2",
-    "date": "2026-12-04"
+    "hash": "a24ab0dde02db701",
+    "date": "2026-12-05"
   },
   "blog/page/3/index.html": {
-    "hash": "7ad5a437fec70e05",
-    "date": "2026-12-04"
+    "hash": "5cdff8536cc9a803",
+    "date": "2026-12-05"
   },
   "blog/page/4/index.html": {
-    "hash": "44944fd7c98685ab",
-    "date": "2026-12-04"
+    "hash": "e5f3b669a26fc334",
+    "date": "2026-12-05"
   },
   "blog/page/5/index.html": {
-    "hash": "6f0fe71ede6db557",
-    "date": "2026-12-04"
+    "hash": "ea56e2f2a708781e",
+    "date": "2026-12-05"
   },
   "blog/page/6/index.html": {
-    "hash": "dcde9d57bc476511",
-    "date": "2026-12-04"
+    "hash": "1c60087f1076f9c7",
+    "date": "2026-12-05"
   },
   "blog/page/7/index.html": {
-    "hash": "c6b01f9ccd561781",
-    "date": "2026-12-04"
+    "hash": "66584be859cc622f",
+    "date": "2026-12-05"
   },
   "blog/page/8/index.html": {
-    "hash": "a0438a76c100798e",
-    "date": "2026-12-04"
+    "hash": "296bd914b388ba71",
+    "date": "2026-12-05"
   },
   "blog/page/9/index.html": {
-    "hash": "f4e78fbf2ae7bf79",
-    "date": "2026-12-04"
+    "hash": "212b67d387e90fdc",
+    "date": "2026-12-05"
   },
   "blog/paid-pilot-project-before-hiring-a-development-team/index.html": {
     "hash": "9f9bca9eb81301f5",
@@ -676,40 +680,40 @@
     "date": "2026-11-23"
   },
   "blog/topic/ai/index.html": {
-    "hash": "72e26e562e48213a",
-    "date": "2026-12-04"
+    "hash": "7726a4469a994250",
+    "date": "2026-12-05"
   },
   "blog/topic/careers/index.html": {
-    "hash": "935591f6c019263b",
-    "date": "2026-12-04"
+    "hash": "e22de869eaaf2fdd",
+    "date": "2026-12-05"
   },
   "blog/topic/cost-and-hiring/index.html": {
-    "hash": "b8a69e84051df2f9",
-    "date": "2026-12-04"
+    "hash": "a5d9bfe75aaf9042",
+    "date": "2026-12-05"
   },
   "blog/topic/industries/index.html": {
-    "hash": "2fb8bca0bdcab331",
-    "date": "2026-12-04"
+    "hash": "6a6320e638138932",
+    "date": "2026-12-05"
   },
   "blog/topic/mobile/index.html": {
-    "hash": "11a4e8b8a2f3241c",
-    "date": "2026-12-04"
+    "hash": "cd489419b827d934",
+    "date": "2026-12-05"
   },
   "blog/topic/news/index.html": {
-    "hash": "38f77a951ce0a9db",
-    "date": "2026-12-04"
+    "hash": "08ce5b8c4727efe3",
+    "date": "2026-12-05"
   },
   "blog/topic/product/index.html": {
-    "hash": "34ecc4a751592144",
-    "date": "2026-12-04"
+    "hash": "52aed0811fb5b21c",
+    "date": "2026-12-05"
   },
   "blog/topic/software-and-cloud/index.html": {
-    "hash": "48f8ffd7ffd420a2",
-    "date": "2026-12-04"
+    "hash": "fee0e40236cd1a3a",
+    "date": "2026-12-05"
   },
   "blog/topic/top-companies/index.html": {
-    "hash": "1ea4aa877ab60f9d",
-    "date": "2026-12-04"
+    "hash": "ff5719027fcbef6e",
+    "date": "2026-12-05"
   },
   "blog/ui-ux-designer-portfolio-tips/index.html": {
     "hash": "04ce8fc3d0bd24a8",
@@ -872,8 +876,8 @@
     "date": "2026-11-22"
   },
   "index.html": {
-    "hash": "2ba14e982f64529c",
-    "date": "2026-12-04"
+    "hash": "0cf082966d64030f",
+    "date": "2026-12-05"
   },
   "industries/agriculture/index.html": {
     "hash": "8a3bd5cbe6537709",
