@@ -1,7 +1,7 @@
 /**
  * NiharRout.com - Official Design System Architecture (2025/2026)
- * Palette: Emerald (#1d4ed8), Warm Porcelain (#f3f4f6),
- *          Warm Alabaster (#f3f4f6), Pure White (#ffffff), Deep Charcoal (#18181a)
+ * Palette: Emerald (#1f6a22), Warm Porcelain (#f4f5f4),
+ *          Warm Alabaster (#f4f5f4), Pure White (#ffffff), Deep Charcoal (#18181a)
  * Typography: Modern Geometric Sans + Clean Editorial Serif
  */
 
@@ -17,16 +17,16 @@
   --font-mono: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 
   /* Palette */
-  --hs-brand: #1d4ed8;
-  --hs-brand-hover: #1e40af;
-  --hs-brand-pressed: #0b0d12;
-  --hs-brand-tint: #e8effe;
-  --hs-brand-glow: rgba(29, 78, 216, 0.22);
+  --hs-brand: #1f6a22;
+  --hs-brand-hover: #14511a;
+  --hs-brand-pressed: #0d100d;
+  --hs-brand-tint: #f0f7ef;
+  --hs-brand-glow: rgba(31, 106, 34, 0.22);
 
   /* Backgrounds */
-  --hs-bg-01: #f3f4f6;          /* Warm porcelain canvas */
-  --hs-bg-02: #f3f4f6;          /* Warm alabaster section contrast */
-  --hs-bg-03: #e8eaee;          /* Subtle surface border fill */
+  --hs-bg-01: #f4f5f4;          /* Warm porcelain canvas */
+  --hs-bg-02: #f4f5f4;          /* Warm alabaster section contrast */
+  --hs-bg-03: #eaede9;          /* Subtle surface border fill */
   --hs-container: #ffffff;       /* Pure white cards */
   --hs-container-dark: #141416;  /* Executive dark footer */
 
@@ -41,16 +41,16 @@
   /* Borders */
   --hs-border-01: rgba(0, 0, 0, 0.14);
   --hs-border-02: rgba(0, 0, 0, 0.08);
-  --hs-border-03: #e5e7eb;       /* Signature warm border */
-  --hs-border-active: #1d4ed8;
+  --hs-border-03: #e7eae6;       /* Signature warm border */
+  --hs-border-active: #1f6a22;
 
   /* Accents */
-  --hs-mint: #1d4ed8;
-  --hs-mint-tint: #e8effe;
+  --hs-mint: #1f6a22;
+  --hs-mint-tint: #f0f7ef;
   --hs-purple: #6e44ff;
   --hs-purple-tint: #f1edff;
-  --hs-teal: #1d4ed8;
-  --hs-teal-tint: #e8effe;
+  --hs-teal: #1f6a22;
+  --hs-teal-tint: #f0f7ef;
 
   /* Radii */
   --hs-radius-xs: 4px;
@@ -189,7 +189,7 @@ p {
   text-transform: uppercase;
   color: var(--hs-brand);
   background-color: var(--hs-brand-tint);
-  border: 1px solid rgba(29, 78, 216, 0.18);
+  border: 1px solid rgba(31, 106, 34, 0.18);
   padding: 5px 12px;
   border-radius: var(--hs-radius-pill);
   margin-bottom: 20px;
@@ -242,14 +242,14 @@ p {
   background-color: var(--hs-brand);
   color: #ffffff;
   border-color: var(--hs-brand);
-  box-shadow: 0 2px 6px rgba(29, 78, 216, 0.22);
+  box-shadow: 0 2px 6px rgba(31, 106, 34, 0.22);
 }
 
 .cl-button.-primary:hover {
   background-color: var(--hs-brand-hover);
   border-color: var(--hs-brand-hover);
   color: #ffffff;
-  box-shadow: 0 4px 14px rgba(29, 78, 216, 0.32);
+  box-shadow: 0 4px 14px rgba(31, 106, 34, 0.32);
   transform: translateY(-1px);
 }
 
@@ -447,7 +447,7 @@ p {
   width: 32px;
   height: 32px;
   border-radius: 8px;
-  background: rgba(29, 78, 216, 0.1);
+  background: rgba(31, 106, 34, 0.1);
   color: var(--hs-brand);
   display: flex;
   align-items: center;
@@ -458,7 +458,7 @@ p {
 }
 
 .dropdown-item:hover .dropdown-icon-wrap {
-  background: rgba(29, 78, 216, 0.18);
+  background: rgba(31, 106, 34, 0.18);
   transform: scale(1.06);
 }
 
@@ -498,7 +498,7 @@ p {
   padding: 5px 12px;
   border-radius: var(--hs-radius-pill);
   background-color: var(--hs-brand-tint);
-  border: 1px solid rgba(29, 78, 216, 0.2);
+  border: 1px solid rgba(31, 106, 34, 0.2);
   color: var(--hs-brand);
   font-size: 11.5px;
   font-weight: 700;
@@ -584,7 +584,7 @@ p {
   width: 100%;
   height: 380px;
   overflow: hidden;
-  background: #e8eaee;
+  background: #eaede9;
 }
 
 .hero-portrait-img {
@@ -705,7 +705,7 @@ p {
   font-weight: 700;
   color: var(--hs-brand);
   background: var(--hs-brand-tint);
-  border: 1px solid rgba(29, 78, 216, 0.15);
+  border: 1px solid rgba(31, 106, 34, 0.15);
   width: 32px;
   height: 32px;
   border-radius: 6px;
@@ -757,7 +757,7 @@ p {
 .service-card-clean:hover {
   transform: translateY(-3px);
   box-shadow: var(--hs-shadow-md);
-  border-color: rgba(29, 78, 216, 0.35);
+  border-color: rgba(31, 106, 34, 0.35);
 }
 
 .service-top-meta {
@@ -889,7 +889,7 @@ p {
   aspect-ratio: 16 / 10;
   border-radius: var(--hs-radius-lg);
   overflow: hidden;
-  background-color: #e8eaee;
+  background-color: #eaede9;
   border: 1px solid var(--hs-border-03);
   box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
   margin-bottom: 20px;
@@ -928,7 +928,7 @@ p {
   font-weight: 600;
   color: var(--hs-mint);
   background: var(--hs-mint-tint);
-  border: 1px solid rgba(29, 78, 216, 0.15);
+  border: 1px solid rgba(31, 106, 34, 0.15);
   padding: 3px 8px;
   border-radius: 4px;
 }
@@ -1075,15 +1075,15 @@ p {
 .faq-item-minimal:hover,
 .faq-item-excited:hover,
 .faq-item:hover {
-  border-color: rgba(29, 78, 216, 0.35);
+  border-color: rgba(31, 106, 34, 0.35);
   box-shadow: 0 4px 18px rgba(0, 0, 0, 0.04);
 }
 
 .faq-item-minimal.open,
 .faq-item-excited.open,
 .faq-item.open {
-  border-color: rgba(29, 78, 216, 0.45);
-  box-shadow: 0 8px 24px rgba(29, 78, 216, 0.08);
+  border-color: rgba(31, 106, 34, 0.45);
+  box-shadow: 0 8px 24px rgba(31, 106, 34, 0.08);
 }
 
 .faq-question-btn,
@@ -1134,7 +1134,7 @@ p {
 .faq-item.open .faq-icon,
 .faq-item.open .faq-toggle-sign {
   transform: rotate(45deg);
-  background: rgba(29, 78, 216, 0.12);
+  background: rgba(31, 106, 34, 0.12);
   color: var(--hs-brand);
 }
 
@@ -1266,7 +1266,7 @@ p {
 .form-select:focus,
 .form-textarea:focus {
   border-color: var(--hs-brand);
-  box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.12);
+  box-shadow: 0 0 0 3px rgba(31, 106, 34, 0.12);
 }
 
 .form-textarea {
@@ -1827,13 +1827,13 @@ p {
 .blog-card:hover {
   transform: translateY(-4px);
   box-shadow: 0 16px 36px rgba(0, 0, 0, 0.06);
-  border-color: rgba(29, 78, 216, 0.35);
+  border-color: rgba(31, 106, 34, 0.35);
 }
 
 .blog-card-thumb {
   width: 100%;
   height: 220px;
-  background: #e8eaee;
+  background: #eaede9;
   overflow: hidden;
   position: relative;
 }
@@ -1869,7 +1869,7 @@ p {
   text-transform: uppercase;
   letter-spacing: 0.05em;
   color: var(--hs-brand);
-  background: rgba(29, 78, 216, 0.08);
+  background: rgba(31, 106, 34, 0.08);
   padding: 4px 10px;
   border-radius: var(--hs-radius-pill);
 }
@@ -2026,7 +2026,7 @@ p {
   font-family: var(--font-body);
   font-size: 17px;
   line-height: 1.8;
-  color: #334155;
+  color: #3d4d3b;
 }
 
 .prose p {
@@ -2083,7 +2083,7 @@ p {
 }
 
 .prose th {
-  background: #2D3E50;
+  background: #374835;
   color: #ffffff;
   padding: 14px 18px;
   text-align: left;
@@ -2097,12 +2097,12 @@ p {
 }
 
 .prose tr:nth-child(even) td {
-  background: #f3f4f6;
+  background: #f4f5f4;
 }
 
 .blog-callout {
-  background: #f3f4f6;
-  border: 1px solid rgba(29, 78, 216, 0.25);
+  background: #f4f5f4;
+  border: 1px solid rgba(31, 106, 34, 0.25);
   border-radius: 16px;
   padding: 24px 28px;
   margin: 36px 0;
@@ -2119,12 +2119,12 @@ p {
   margin-bottom: 0;
   font-size: 15.5px;
   line-height: 1.65;
-  color: #4a5568;
+  color: #536151;
 }
 
 /* High-Converting In-Article CTA */
 .blog-cta-box {
-  background: #0b0d12;
+  background: #0d100d;
   color: #ffffff;
   border-radius: 20px;
   padding: 40px 36px;
@@ -2140,7 +2140,7 @@ p {
 }
 
 .blog-cta-box p, .ed-page .blog-cta-box p {
-  color: #CBD5E1;
+  color: #d2dcd0;
   font-size: 16px;
   line-height: 1.6;
   max-width: 580px;
@@ -2250,15 +2250,15 @@ p {
 .cap-card:hover {
   transform: translateY(-4px);
   border-color: var(--hs-brand);
-  box-shadow: 0 16px 36px rgba(29, 78, 216, 0.09);
+  box-shadow: 0 16px 36px rgba(31, 106, 34, 0.09);
 }
 
 .cap-icon {
   width: 50px;
   height: 50px;
   border-radius: 12px;
-  background: #e8effe;
-  border: 1px solid rgba(29, 78, 216, 0.2);
+  background: #f0f7ef;
+  border: 1px solid rgba(31, 106, 34, 0.2);
   color: var(--hs-brand);
   display: flex;
   align-items: center;
@@ -2269,7 +2269,7 @@ p {
 
 .cap-card:hover .cap-icon {
   transform: scale(1.06);
-  background: #c7d7fe;
+  background: #d3ecc4;
 }
 
 .cap-icon svg {
@@ -2348,7 +2348,7 @@ p {
   width: 40px;
   height: 40px;
   border-radius: 50%;
-  background: rgba(29, 78, 216, 0.1);
+  background: rgba(31, 106, 34, 0.1);
   color: var(--hs-brand);
   font-family: var(--font-display);
   font-size: 18px;
@@ -2463,7 +2463,7 @@ p {
 
 .techstack-pill:hover {
   background: #ffffff;
-  border-color: rgba(29, 78, 216, 0.4);
+  border-color: rgba(31, 106, 34, 0.4);
   transform: translateY(-1px);
 }
 
@@ -2493,7 +2493,7 @@ p {
 .case-study-media-col {
   position: relative;
   min-height: 380px;
-  background: #e8eaee;
+  background: #eaede9;
   overflow: hidden;
 }
 

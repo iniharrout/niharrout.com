@@ -80,9 +80,9 @@ function initLeadForms() {
       return;
     }
     el.style.display = 'block';
-    el.style.background = ok ? '#e8effe' : '#e8effe';
-    el.style.color = ok ? '#1d4ed8' : '#1e40af';
-    el.style.border = '1px solid ' + (ok ? '#93b4fa' : 'rgba(29, 78, 216,.25)');
+    el.style.background = ok ? '#f0f7ef' : '#f0f7ef';
+    el.style.color = ok ? '#1f6a22' : '#14511a';
+    el.style.border = '1px solid ' + (ok ? '#9fd67f' : 'rgba(31, 106, 34,.25)');
   }
 
   function mailtoHref(lead) {

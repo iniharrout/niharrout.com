@@ -33,17 +33,17 @@ const avatar = 'data:image/jpeg;base64,' + fs.readFileSync(path.join(ROOT, 'asse
 const page = (slug, m) => `<!doctype html><html><head><meta charset="utf-8">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500&family=Inter:wght@500;600;700&display=swap">
 <style>
-:root{--d-ink:#10213f;--d-blue:#7ea6ff;--d-deep:#1d4ed8;--d-sky:#e8effe;--d-sun:#fff4d6;--d-peach:#ffeee6;--d-yellow:#ffd34d;--d-coral:#ff8f6b;--d-paper:#fff}
+:root{--d-ink:#1e341b;--d-blue:#9fd67f;--d-deep:#1f6a22;--d-sky:#f0f7ef;--d-sun:#fff4d6;--d-peach:#ffeee6;--d-yellow:#ffd34d;--d-coral:#ff8f6b;--d-paper:#fff}
 *{box-sizing:border-box;margin:0}
-body{width:1200px;height:630px;overflow:hidden;font-family:Inter,sans-serif;color:#0b0d12;background:#fff radial-gradient(circle,#d7dce5 1.2px,transparent 1.3px) 0 0/22px 22px}
+body{width:1200px;height:630px;overflow:hidden;font-family:Inter,sans-serif;color:#0d100d;background:#fff radial-gradient(circle,#dbe2da 1.2px,transparent 1.3px) 0 0/22px 22px}
 .wrap{display:grid;grid-template-columns:1fr 520px;gap:40px;align-items:center;height:100%;padding:0 56px 0 64px}
-.brand{font:700 30px Inter;letter-spacing:-.02em}.brand i{color:#1d4ed8;font-style:normal}
-.tag{display:flex;align-items:center;gap:12px;margin:44px 0 22px;font:600 17px Inter;letter-spacing:.12em;text-transform:uppercase;color:#475569}
-.tag:before{content:'';width:30px;height:2px;background:#1d4ed8}
+.brand{font:700 30px Inter;letter-spacing:-.02em}.brand i{color:#1f6a22;font-style:normal}
+.tag{display:flex;align-items:center;gap:12px;margin:44px 0 22px;font:600 17px Inter;letter-spacing:.12em;text-transform:uppercase;color:#51614f}
+.tag:before{content:'';width:30px;height:2px;background:#1f6a22}
 h1{font:500 ${m.title.length > 64 ? 48 : 54}px/1.1 Fraunces,serif;letter-spacing:-.02em;max-width:15ch}
-.by{display:flex;align-items:center;gap:14px;margin-top:40px;font:600 18px Inter;color:#0b0d12}.by img{width:44px;height:44px;border-radius:50%}
-.by span{color:#64748b;font-weight:500}
-.art svg{width:520px;height:325px;display:block;filter:drop-shadow(0 18px 40px rgba(16,33,63,.12))}
+.by{display:flex;align-items:center;gap:14px;margin-top:40px;font:600 18px Inter;color:#0d100d}.by img{width:44px;height:44px;border-radius:50%}
+.by span{color:#70826d;font-weight:500}
+.art svg{width:520px;height:325px;display:block;filter:drop-shadow(0 18px 40px rgba(30, 52, 27,.12))}
 </style></head><body><div class="wrap"><div>
 <div class="brand">nihar<i>.</i></div>
 <div class="tag">${esc(m.tag)} &middot; ${m.min} min read</div>

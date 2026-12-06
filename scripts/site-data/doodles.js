@@ -187,7 +187,7 @@ const ALIAS = {
 const TONES = {
   blue: '',
   coral: '--d-blue:#ff8f6b;--d-sky:#ffeee6;--d-coral:#ffc94d',
-  yellow: '--d-blue:#ffc94d;--d-sky:#fff4d6;--d-yellow:#7ea6ff',
+  yellow: '--d-blue:#ffc94d;--d-sky:#fff4d6;--d-yellow:#9fd67f',
   violet: '--d-blue:#a78bfa;--d-sky:#f1ecff',
   green: '--d-blue:#5fd39a;--d-sky:#e6f6ee',
 };

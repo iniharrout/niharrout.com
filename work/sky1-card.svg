@@ -20,18 +20,18 @@
 
   <!-- Main Mockup Window -->
   <g transform="translate(100, 80)" filter="url(#glow_sky1-card)">
-    <rect width="1000" height="590" rx="20" fill="#12161F" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="1.5"/>
+    <rect width="1000" height="590" rx="20" fill="#161c15" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="1.5"/>
     
     <!-- Top Bar -->
-    <rect width="1000" height="56" rx="20" fill="#181E29"/>
+    <rect width="1000" height="56" rx="20" fill="#1d251c"/>
     <path d="M 0 56 L 1000 56" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
     <circle cx="36" cy="28" r="6" fill="#EF4444"/>
     <circle cx="56" cy="28" r="6" fill="#F59E0B"/>
-    <circle cx="76" cy="28" r="6" fill="#2563eb"/>
+    <circle cx="76" cy="28" r="6" fill="#2f8a2c"/>
     
     <!-- Badge -->
-    <rect x="110" y="15" width="200" height="26" rx="13" fill="#0F131C" stroke="#FFFFFF" stroke-opacity="0.08"/>
-    <text x="130" y="32" font-family="-apple-system, sans-serif" font-size="11" font-weight="700" fill="#94A3B8">ALL-IN-ONE EVENT BOOKING</text>
+    <rect x="110" y="15" width="200" height="26" rx="13" fill="#131912" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <text x="130" y="32" font-family="-apple-system, sans-serif" font-size="11" font-weight="700" fill="#9fb09c">ALL-IN-ONE EVENT BOOKING</text>
 
     <rect x="780" y="15" width="180" height="26" rx="13" fill="#F59E0B" fill-opacity="0.15" stroke="#F59E0B" stroke-opacity="0.4"/>
     <text x="804" y="32" font-family="-apple-system, sans-serif" font-size="11" font-weight="700" fill="#F59E0B">NIHARROUT.COM</text>
@@ -42,51 +42,51 @@
       <text x="16" y="17" font-family="monospace" font-size="11" font-weight="700" fill="#F59E0B">CASE STUDY</text>
       
       <text x="0" y="70" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="32" font-weight="800" fill="#FFFFFF">SkyeOne — Wedding &amp; Event Booking Platform</text>
-      <text x="0" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="500" fill="#94A3B8">Unified Venue &amp; Multi-Vendor Marketplace</text>
+      <text x="0" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="500" fill="#9fb09c">Unified Venue &amp; Multi-Vendor Marketplace</text>
 
       <!-- Mockup UI Elements / Dashboard Preview -->
       <g transform="translate(0, 140)">
-        <rect width="280" height="280" rx="14" fill="#181F2B" stroke="#FFFFFF" stroke-opacity="0.08"/>
+        <rect width="280" height="280" rx="14" fill="#1e271c" stroke="#FFFFFF" stroke-opacity="0.08"/>
         <text x="20" y="36" font-family="-apple-system, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Core Architecture</text>
-        <rect x="20" y="56" width="240" height="44" rx="8" fill="#0F141D"/>
+        <rect x="20" y="56" width="240" height="44" rx="8" fill="#131a12"/>
         <text x="34" y="82" font-family="monospace" font-size="11" fill="#F59E0B">✓ Zero Data Silos</text>
         
-        <rect x="20" y="110" width="240" height="44" rx="8" fill="#0F141D"/>
-        <text x="34" y="136" font-family="monospace" font-size="11" fill="#2563eb">✓ Role-Based Access</text>
+        <rect x="20" y="110" width="240" height="44" rx="8" fill="#131a12"/>
+        <text x="34" y="136" font-family="monospace" font-size="11" fill="#2f8a2c">✓ Role-Based Access</text>
 
-        <rect x="20" y="164" width="240" height="44" rx="8" fill="#0F141D"/>
+        <rect x="20" y="164" width="240" height="44" rx="8" fill="#131a12"/>
         <text x="34" y="190" font-family="monospace" font-size="11" fill="#FFFFFF">✓ 100% Real-Time Sync</text>
 
         <rect x="20" y="218" width="240" height="44" rx="8" fill="#F59E0B" fill-opacity="0.15"/>
         <text x="34" y="244" font-family="monospace" font-size="11" font-weight="700" fill="#F59E0B">✓ Shipped by Creuto</text>
 
         <!-- Right Side Big Graphic Panel -->
-        <rect x="305" y="0" width="595" height="280" rx="14" fill="#181F2B" stroke="#FFFFFF" stroke-opacity="0.08"/>
+        <rect x="305" y="0" width="595" height="280" rx="14" fill="#1e271c" stroke="#FFFFFF" stroke-opacity="0.08"/>
         
-        <rect x="330" y="25" width="545" height="60" rx="10" fill="#0F141D"/>
+        <rect x="330" y="25" width="545" height="60" rx="10" fill="#131a12"/>
         <circle cx="360" cy="55" r="16" fill="#F59E0B" fill-opacity="0.2"/>
         <circle cx="360" cy="55" r="8" fill="#F59E0B"/>
         <text x="395" y="52" font-family="-apple-system, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">SkyeOne — Wedding &amp; Event Booking Platform</text>
-        <text x="395" y="70" font-family="monospace" font-size="11" fill="#64748B">Production Case Study UI Walkthrough</text>
+        <text x="395" y="70" font-family="monospace" font-size="11" fill="#70826d">Production Case Study UI Walkthrough</text>
 
         <!-- Metrics Row -->
         <g transform="translate(330, 105)">
-          <rect width="170" height="145" rx="10" fill="#0F141D"/>
-          <text x="20" y="32" font-family="monospace" font-size="10" fill="#64748B">STATUS</text>
-          <text x="20" y="66" font-family="-apple-system, sans-serif" font-size="24" font-weight="800" fill="#2563eb">Live</text>
-          <text x="20" y="100" font-family="-apple-system, sans-serif" font-size="11" fill="#94A3B8">In Production</text>
-          <rect x="20" y="116" width="130" height="6" rx="3" fill="#2563eb" fill-opacity="0.4"/>
+          <rect width="170" height="145" rx="10" fill="#131a12"/>
+          <text x="20" y="32" font-family="monospace" font-size="10" fill="#70826d">STATUS</text>
+          <text x="20" y="66" font-family="-apple-system, sans-serif" font-size="24" font-weight="800" fill="#2f8a2c">Live</text>
+          <text x="20" y="100" font-family="-apple-system, sans-serif" font-size="11" fill="#9fb09c">In Production</text>
+          <rect x="20" y="116" width="130" height="6" rx="3" fill="#2f8a2c" fill-opacity="0.4"/>
 
-          <rect x="185" width="170" height="145" rx="10" fill="#0F141D"/>
-          <text x="20" y="32" font-family="monospace" font-size="10" fill="#64748B">DELIVERY</text>
+          <rect x="185" width="170" height="145" rx="10" fill="#131a12"/>
+          <text x="20" y="32" font-family="monospace" font-size="10" fill="#70826d">DELIVERY</text>
           <text x="20" y="66" font-family="-apple-system, sans-serif" font-size="24" font-weight="800" fill="#F59E0B">100%</text>
-          <text x="20" y="100" font-family="-apple-system, sans-serif" font-size="11" fill="#94A3B8">On Schedule</text>
+          <text x="20" y="100" font-family="-apple-system, sans-serif" font-size="11" fill="#9fb09c">On Schedule</text>
           <rect x="20" y="116" width="130" height="6" rx="3" fill="#F59E0B" fill-opacity="0.4"/>
 
-          <rect x="370" width="175" height="145" rx="10" fill="#0F141D"/>
-          <text x="20" y="32" font-family="monospace" font-size="10" fill="#64748B">ENGINEERING</text>
+          <rect x="370" width="175" height="145" rx="10" fill="#131a12"/>
+          <text x="20" y="32" font-family="monospace" font-size="10" fill="#70826d">ENGINEERING</text>
           <text x="20" y="66" font-family="-apple-system, sans-serif" font-size="24" font-weight="800" fill="#FFFFFF">Creuto</text>
-          <text x="20" y="100" font-family="-apple-system, sans-serif" font-size="11" fill="#94A3B8">Dedicated Team</text>
+          <text x="20" y="100" font-family="-apple-system, sans-serif" font-size="11" fill="#9fb09c">Dedicated Team</text>
           <rect x="20" y="116" width="135" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.3"/>
         </g>
       </g>

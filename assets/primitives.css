@@ -11,11 +11,11 @@
  */
 
 :root {
-  --prim-accent: #1d4ed8;
-  --prim-accent-hover: #1e40af;
-  --prim-ink: #0b0d12;
-  --prim-label: #475569;
-  --prim-line: #d1d5db;
+  --prim-accent: #1f6a22;
+  --prim-accent-hover: #14511a;
+  --prim-ink: #0d100d;
+  --prim-label: #51614f;
+  --prim-line: #d4d9d3;
   --prim-radius: 10px;
   --prim-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 }
@@ -71,7 +71,7 @@ html body:not(#_) :is(.sc-footer, .partner-calm, .ai-dark, .is-dark, .dark-band,
 }
 html body:not(#_) :is(.sc-footer, .partner-calm, .ai-dark, .is-dark, .dark-band, .cta-dark) :is(.kicker, .hero-eyebrow, .ed-label,
   .sec-eyebrow, .hs-eyebrow, .badge-pill, .narrative-badge, .tool-hero-label, .wwm-pill, .sc-foot-eyebrow)::before {
-  background: #93c5fd;
+  background: #9fd67f;
 }
 
 /* ================= Buttons =================
@@ -133,10 +133,10 @@ button, input, select, textarea { font-family: inherit; }
    Spot illustrations from scripts/site-data/doodles.js: one ink outline over flat fills.
    The palette is set here; the drawings only reference these variables. */
 :root {
-  --d-ink: #10213f;
-  --d-blue: #7ea6ff;
-  --d-deep: #1d4ed8;
-  --d-sky: #e8effe;
+  --d-ink: #1e341b;
+  --d-blue: #9fd67f;
+  --d-deep: #1f6a22;
+  --d-sky: #f0f7ef;
   --d-sun: #fff4d6;
   --d-peach: #ffeee6;
   --d-yellow: #ffd34d;
@@ -155,7 +155,7 @@ html body:not(#_) :is(.ed-logos-label, .service-card-tag, .work-outcome-badge, .
   .calc-option-tag, .sidebar-eyebrow, .sidebar-standard-badge, .sidebar-summary-title, .summary-edit-link, .team-chip) {
   font-size: 12px;
 }
-html body:not(#_) :is(.hero-proofline span, .work-tech-tags li) { color: #475569; }
+html body:not(#_) :is(.hero-proofline span, .work-tech-tags li) { color: #51614f; }
 
 /* ================= Touch targets (phones) =================
    Controls people tap on purpose get 44px; dense link lists get at least 24px (WCAG 2.5.8). */
@@ -175,7 +175,7 @@ html body:not(#_) .tool-card-art { display: block; width: 88px; height: 88px; ma
 /* Guides: the cover image fits its column on every guide, and wide tables scroll sideways on
    small screens instead of pushing the page wider than the phone. */
 .article-figure { margin: 0 0 36px; }
-.article-figure img { display: block; width: 100%; max-width: 100%; height: auto; border-radius: 18px; border: 1px solid rgba(9, 13, 22, 0.08); }
+.article-figure img { display: block; width: 100%; max-width: 100%; height: auto; border-radius: 18px; border: 1px solid rgba(13, 19, 12, 0.08); }
 @media (max-width: 760px) {
   html body:not(#_) article table { display: block; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
 }

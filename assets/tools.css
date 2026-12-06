@@ -4,17 +4,17 @@
  */
 
 :root {
-  --tool-paper: #f3f4f6;
-  --tool-paper-2: #e8eaee;
+  --tool-paper: #f4f5f4;
+  --tool-paper-2: #eaede9;
   --tool-paper-card: #ffffff;
   --tool-ink: #1d1b18;
   --tool-ink-2: #4a453d;
   --tool-ink-3: #676154;
   --tool-rule: #d6cdb9;
   --tool-rule-dark: #1d1b18;
-  --tool-accent: #1d4ed8;
-  --tool-accent-tint: #e8effe;
-  --tool-accent-hover: #1e40af;
+  --tool-accent: #1f6a22;
+  --tool-accent-tint: #f0f7ef;
+  --tool-accent-hover: #14511a;
   --tool-radius: 4px;
   /* Labels, tags and small numbers use the body sans; true monospace is kept only for the product mock-ups (hero-demo.css, blueprint.css). */
   --tool-mono: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -1197,7 +1197,7 @@
   flex-wrap: wrap;
   gap: 4px;
   padding: 12px 16px;
-  background: #f3f4f6;
+  background: #f4f5f4;
   border-bottom: 1px solid var(--tool-rule);
   border-radius: var(--tool-radius) var(--tool-radius) 0 0;
   position: relative;
@@ -1235,7 +1235,7 @@
 }
 
 .btn-format-tool:hover {
-  background: #e8eaee;
+  background: #eaede9;
   color: var(--tool-ink);
   border-color: var(--tool-rule);
 }
@@ -1364,7 +1364,7 @@
   flex-wrap: wrap;
   gap: 12px;
   padding: 14px 20px;
-  background: #f3f4f6;
+  background: #f4f5f4;
   border-top: 1px solid var(--tool-rule);
   border-radius: 0 0 var(--tool-radius) var(--tool-radius);
 }
@@ -1413,7 +1413,7 @@
 .btn-editor-primary:hover {
   background: var(--tool-accent-hover);
   border-color: var(--tool-accent-hover);
-  box-shadow: 0 2px 8px rgba(29, 78, 216, 0.25);
+  box-shadow: 0 2px 8px rgba(31, 106, 34, 0.25);
 }
 
 /* Hook Meter & Stats Card */
@@ -1462,7 +1462,7 @@
 .hook-progress-track {
   width: 100%;
   height: 6px;
-  background: #e5e7eb;
+  background: #e7eae6;
   border-radius: 3px;
   overflow: hidden;
   margin-bottom: 10px;
@@ -1471,7 +1471,7 @@
 .hook-progress-bar {
   height: 100%;
   width: 0%;
-  background: #1d4ed8;
+  background: #1f6a22;
   transition: width 0.2s ease, background-color 0.2s ease;
   border-radius: 3px;
 }
@@ -1483,7 +1483,7 @@
 }
 
 .hook-meter-status.status-good {
-  color: #0b0d12;
+  color: #0d100d;
 }
 
 .hook-meter-status.status-warn {
@@ -1533,7 +1533,7 @@
 /* Device Segmented Control */
 .device-toggle-wrap {
   display: inline-flex;
-  background: #e5e7eb;
+  background: #e7eae6;
   padding: 3px;
   border-radius: 6px;
   gap: 2px;
@@ -1741,7 +1741,7 @@
 }
 
 .li-reaction-icon.celebrate {
-  background: #3b82f6;
+  background: #46a032;
   color: #fff;
 }
 
@@ -1911,7 +1911,7 @@
 }
 
 .btn-copy-style {
-  background: #f3f4f6;
+  background: #f4f5f4;
   border: 1px solid var(--tool-rule);
   border-radius: 4px;
   padding: 5px 10px;
@@ -1932,8 +1932,8 @@
 }
 
 .style-preview-box {
-  background: #f3f4f6;
-  border: 1px solid #e5e7eb;
+  background: #f4f5f4;
+  border: 1px solid #e7eae6;
   border-radius: 4px;
   padding: 8px;
   flex-grow: 1;
@@ -1983,7 +1983,7 @@
 }
 
 .formatter-toast.info {
-  background: #1e3a8a;
+  background: #0b3d12;
 }
 
 .formatter-toast.error {
@@ -2067,7 +2067,7 @@
 }
 
 .faq-question:hover {
-  background: #f3f4f6;
+  background: #f4f5f4;
 }
 
 .faq-question svg {
@@ -2097,9 +2097,9 @@
 .tool-help { margin: 56px 0 8px; max-width: 760px; }
 .tool-help h2 { margin: 0 0 12px; font-size: clamp(1.4rem, 2.4vw, 1.8rem); letter-spacing: -0.02em; }
 .tool-help h3 { margin: 32px 0 12px; font-size: 1.1rem; }
-.tool-help p { margin: 0 0 14px; color: var(--tool-ink-2, #475569); line-height: 1.7; }
-.tool-help ul { margin: 0; padding-left: 20px; color: var(--tool-ink-2, #475569); line-height: 1.7; }
+.tool-help p { margin: 0 0 14px; color: var(--tool-ink-2, #51614f); line-height: 1.7; }
+.tool-help ul { margin: 0; padding-left: 20px; color: var(--tool-ink-2, #51614f); line-height: 1.7; }
 .tool-help li { margin-bottom: 8px; }
-.tool-q { border-bottom: 1px solid rgba(15, 23, 42, 0.1); padding: 4px 0; }
+.tool-q { border-bottom: 1px solid rgba(23, 36, 21, 0.1); padding: 4px 0; }
 .tool-q summary { cursor: pointer; padding: 12px 0; font-weight: 600; }
 .tool-q p { margin: 0 0 14px; }
