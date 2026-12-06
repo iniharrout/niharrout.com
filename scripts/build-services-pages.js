@@ -230,30 +230,59 @@ const SUB_DOODLE = {
 const DOODLE = { custom: 'custom-software', mobile: 'mobile', web: 'web', devops: 'cloud', ai: 'ai', startup: 'rocket' };
 const TAGS = { custom: 'Custom software', mobile: 'Mobile', web: 'Web', devops: 'Cloud and delivery', ai: 'AI, OpenAI Select Partner', startup: 'Product and startups' };
 const CHECK = '<svg width="15" height="15" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>';
+// The homepage shows three offers and one consulting band; every other service keeps its own page.
+const HOME_OFFERS = [
+  { tag: 'AI and automation', doodle: 'ai', title: 'AI & Business Automation', href: '/services/ai-product-development',
+    desc: 'Take repetitive work off your team. AI agents and automated workflows, connected to the tools you already use.',
+    items: ['AI agents', 'Workflow automation', 'Business process automation', 'System integrations'] },
+  { tag: 'Custom software', doodle: 'custom-software', title: 'Custom Software Development', href: '/services/custom-software-development',
+    desc: 'Software built around how your business actually runs, from internal tools to full platforms.',
+    items: ['Enterprise software', 'Business management platforms', 'Internal dashboards', 'Complex integrations'] },
+  { tag: 'Product and SaaS', doodle: 'rocket', title: 'SaaS & Product Engineering', href: '/services/product-strategy-prd',
+    desc: 'From first idea to a live product: SaaS platforms, web and mobile apps, built to be used and improved.',
+    items: ['SaaS development', 'Web applications', 'Mobile applications', 'MVP and product development'] },
+];
+const HOME_CONSULT = ['Branding and positioning', 'Marketing strategy and content', 'Sales process automation', 'Email marketing for sales', 'Blog and content automation'];
+const HOME_ALSO = [['Mobile app development', '/services/mobile-app-development'], ['Web development', '/services/web-application-development'], ['AI engineering', '/services/ai-product-development'], ['DevOps and cloud', '/services/devops-cloud-engineering'], ['Hire developers', '/hire'], ['All services', '/services']];
 function homeServices() {
-  const cards = families.map((f) => `          <article class="service-bento-card">
+  const cards = HOME_OFFERS.map((o) => `          <article class="service-bento-card">
             <div class="service-card-top">
-              <span class="doodle-wrap service-doodle">${doodle(DOODLE[f.key])}</span>
-              <span class="service-card-tag">${esc(TAGS[f.key])}</span>
-              <h3 class="service-card-title">${esc(f.name)}</h3>
-              <p class="service-card-desc">${esc(f.menu)}</p>
+              <span class="doodle-wrap service-doodle">${doodle(o.doodle)}</span>
+              <span class="service-card-tag">${esc(o.tag)}</span>
+              <h3 class="service-card-title">${esc(o.title)}</h3>
+              <p class="service-card-desc">${esc(o.desc)}</p>
               <ul class="service-feature-list">
-                ${f.items.slice(0, 3).map((it) => `<li>${CHECK}${esc(itemOf(f, it).name)}</li>`).join('\n                ')}
+                ${o.items.map((it) => `<li>${CHECK}${esc(it)}</li>`).join('\n                ')}
               </ul>
             </div>
-            <a href="${f.path}" class="service-card-action"><span>Explore ${esc(f.name)}</span> &rarr;</a>
+            <a href="${o.href}" class="service-card-action"><span>Explore ${esc(o.title)}</span> &rarr;</a>
           </article>`).join('\n\n');
   return `        <!-- home:services -->
         <header class="ed-head">
-          <p class="ed-label">Services</p>
-          <h2 class="section-title">Software, mobile app and AI development services.</h2>
-          <p>Six areas of work for startups and enterprises worldwide, one process: a clear PRD first, then an in-house team builds it and keeps improving it.</p>
+          <p class="ed-label">What I can do for your company</p>
+          <h2 class="section-title">Software, mobile app and AI development for growing companies.</h2>
+          <p>Pick the problem you have. Every project starts with a free 30-minute call and a written proposal within 24 hours.</p>
         </header>
 
         <div class="bento-services-grid">
 ${cards}
         </div>
-        <p class="ed-post-more"><a href="/services" class="link-arrow">See all services <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+
+        <div class="home-consult is-dark" id="consulting">
+          <div class="home-consult-copy">
+            <p class="ed-label">Growth consulting</p>
+            <h3 class="home-consult-title">I built Creuto. I can set up the same growth systems in your company.</h3>
+            <p>Branding, marketing and sales are what I work on at Creuto every day, with the email, follow-up and blog systems we use ourselves. If your product is good but the way you sell it is inconsistent, I can work with your team to decide what to fix, then install those systems with you.</p>
+            <a href="#contact" class="hero-btn-primary home-consult-btn"><span>Talk to me about it</span> &rarr;</a>
+          </div>
+          <ul class="home-consult-list">
+            ${HOME_CONSULT.map((t) => `<li>${CHECK}${esc(t)}</li>`).join('\n            ')}
+          </ul>
+        </div>
+
+        <ul class="home-where-pills home-also" aria-label="More services">
+          ${HOME_ALSO.map(([t, h]) => `<li><a href="${h}">${esc(t)}</a></li>`).join('\n          ')}
+        </ul>
         <!-- /home:services -->`;
 }
 
