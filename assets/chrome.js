@@ -250,7 +250,7 @@
 
   // Floating WhatsApp button, shown once the visitor scrolls. Not on careers, booking or thank-you pages.
   (function whatsappButton() {
-    if (/^\/(work-with-me|thank-you|book|offline|preview)(\/|$)/.test(location.pathname) || document.querySelector('[data-no-wa], .sc-wafab')) return;
+    if (location.pathname === '/' || /^\/(work-with-me|thank-you|book|offline|preview)(\/|$)/.test(location.pathname) || document.querySelector('[data-no-wa], .sc-wafab')) return;
     var h1 = document.querySelector('h1');
     var topic = h1 ? h1.textContent.replace(/\s+/g, ' ').trim().slice(0, 90) : document.title;
     var text = 'Hi Nihar, I found your website (' + topic + ') and would like to discuss a project.';

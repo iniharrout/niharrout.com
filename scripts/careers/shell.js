@@ -48,7 +48,7 @@ function head({ title, description, canonical, graph, image }) {
 ${ld({ '@context': 'https://schema.org', '@graph': graph })}
   </script>
   <link rel="stylesheet" href="/assets/chrome.css?v=61-g5">
-  <script src="/assets/chrome.js?v=20" defer></script>
+  <script src="/assets/chrome.js?v=21" defer></script>
 </head>
 <body class="wwm">
 <!-- chrome:header -->

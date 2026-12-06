@@ -2237,8 +2237,17 @@ body.page-home .plan-2027-reads a { display: inline-block; margin: 4px 14px 0 0;
 body.page-home .plan-2027-reads a:hover { text-decoration: underline; text-underline-offset: 3px; }
 @media (max-width: 900px) { body.page-home .plan-2027-card { grid-template-columns: 1fr; } body.page-home .plan-2027-year { padding: 28px 24px; border-right: 0; border-bottom: 1px solid rgba(13, 19, 12, 0.08); } body.page-home .plan-2027-body { padding: 26px 22px; } body.page-home .plan-2027-steps { grid-template-columns: 1fr; } }
 
-/* ---------- 2027 nudge card (homepage, once per visitor) ---------- */
-.p27-nudge { position: fixed; right: 24px; bottom: 24px; z-index: 900; width: 340px; max-width: calc(100vw - 32px); padding: 18px 18px 16px; border: 1px solid rgba(13, 19, 12, 0.1); border-radius: 18px; background: #fff; box-shadow: 0 18px 44px -18px rgba(13, 19, 12, 0.35); font-family: var(--font-body, "Inter", system-ui, sans-serif); opacity: 0; transform: translateY(18px); transition: opacity .4s ease, transform .5s cubic-bezier(.2, .8, .2, 1); }
+/* ---------- 2027 widget: pill + card (homepage, replaces the WhatsApp float) ---------- */
+.p27-fab { position: fixed; right: 20px; bottom: calc(20px + env(safe-area-inset-bottom)); z-index: 950; display: inline-flex; align-items: center; gap: 10px; height: 52px; padding: 0 20px 0 18px; border: 1px solid rgba(13, 19, 12, 0.12); border-radius: 999px; background: #fff; color: #0d1209; font: 600 14px/1 var(--font-body, "Inter", system-ui, sans-serif); cursor: pointer; box-shadow: 0 12px 28px -12px rgba(13, 19, 12, 0.4); opacity: 0; transform: translateY(16px); pointer-events: none; transition: opacity .25s ease, transform .3s cubic-bezier(.2, .8, .2, 1), border-color .15s ease; }
+.p27-fab.is-on { opacity: 1; transform: none; pointer-events: auto; }
+.p27-fab:hover, .p27-fab[aria-expanded="true"] { border-color: #26801f; }
+.p27-fab:focus-visible { outline: 3px solid #26801f; outline-offset: 3px; }
+.p27-fab-dot { position: relative; width: 9px; height: 9px; border-radius: 50%; background: #26801f; }
+.p27-fab-dot::after { content: ""; position: absolute; inset: 0; border-radius: 50%; background: #26801f; animation: p27-ping 2.2s ease-out infinite; }
+@keyframes p27-ping { 0% { opacity: .55; transform: scale(1); } 100% { opacity: 0; transform: scale(2.6); } }
+.p27-fab-short { display: none; }
+.p27-nudge { position: fixed; right: 20px; bottom: calc(84px + env(safe-area-inset-bottom)); z-index: 949; width: 340px; max-width: calc(100vw - 32px); padding: 18px 18px 16px; border: 1px solid rgba(13, 19, 12, 0.1); border-radius: 18px; background: #fff; box-shadow: 0 18px 44px -18px rgba(13, 19, 12, 0.35); font-family: var(--font-body, "Inter", system-ui, sans-serif); opacity: 0; transform: translateY(14px); transition: opacity .3s ease, transform .4s cubic-bezier(.2, .8, .2, 1); }
+.p27-nudge[hidden] { display: none; }
 .p27-nudge.is-in { opacity: 1; transform: none; }
 .p27-nudge-tag { display: inline-block; margin: 0 0 8px; padding: 3px 10px; border-radius: 999px; background: #eaf5e2; color: #1d6a18; font-size: 11.5px; font-weight: 700; letter-spacing: .04em; }
 .p27-nudge-title { margin: 0 0 6px; padding-right: 22px; font-family: var(--font-display, "Fraunces", serif); font-size: 19px; font-weight: 600; line-height: 1.25; color: #0d1209; }
@@ -2251,6 +2260,10 @@ body.page-home .plan-2027-reads a:hover { text-decoration: underline; text-under
 .p27-nudge-wa svg { width: 18px; height: 18px; color: #1ebe5b; }
 .p27-nudge-x { position: absolute; top: 8px; right: 8px; width: 28px; height: 28px; border: 0; border-radius: 50%; background: transparent; color: #51614f; font-size: 20px; line-height: 1; cursor: pointer; }
 .p27-nudge-x:hover { background: #f3f5f1; color: #0d1209; }
-@media (max-width: 720px) { .p27-nudge { left: 16px; right: 16px; width: auto; max-width: none; bottom: calc(16px + env(safe-area-inset-bottom)); } }
-@media print { .p27-nudge { display: none; } }
-@media (prefers-reduced-motion: reduce) { .p27-nudge { transition: none; } }
+@media (max-width: 720px) {
+  .p27-fab { right: 16px; bottom: calc(16px + env(safe-area-inset-bottom)); height: 48px; padding: 0 16px; }
+  .p27-fab-long { display: none; } .p27-fab-short { display: inline; }
+  .p27-nudge { left: 16px; right: 16px; width: auto; max-width: none; bottom: calc(76px + env(safe-area-inset-bottom)); }
+}
+@media print { .p27-fab, .p27-nudge { display: none; } }
+@media (prefers-reduced-motion: reduce) { .p27-fab, .p27-nudge { transition: none; } .p27-fab-dot::after { animation: none; } }
