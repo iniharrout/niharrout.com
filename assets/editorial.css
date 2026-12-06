@@ -2190,8 +2190,15 @@ body.page-home .home-consult-card { border-radius: 22px; }
 body.page-home .home-consult-intro { background: #eaf5e2; }
 
 /* ---------- Homepage hero: Upfynd announcement pill ---------- */
-body.page-home .hero-new { display: inline-flex; align-items: center; gap: 10px; max-width: 100%; margin: 0 0 18px; padding: 5px 14px 5px 5px; border: 1px solid rgba(13, 19, 12, 0.1); border-radius: 999px; background: #fff; color: #0d1209; font-size: 13.5px; line-height: 1.3; text-decoration: none; transition: border-color .15s ease; }
-body.page-home .hero-new:hover { border-color: var(--accent); }
+body.page-home .hero-new { display: inline-flex; align-items: center; gap: 10px; max-width: 100%; margin: 0 0 18px; padding: 5px 14px 5px 5px; position: relative; overflow: hidden; isolation: isolate; border: 1px solid rgba(255, 255, 255, 0.85); border-radius: 999px; background: linear-gradient(110deg, rgba(86, 177, 27, 0.16), rgba(255, 255, 255, 0.55) 45%, rgba(86, 177, 27, 0.16)) 0 0 / 220% 100%; -webkit-backdrop-filter: blur(14px) saturate(1.4); backdrop-filter: blur(14px) saturate(1.4); box-shadow: 0 8px 24px -12px rgba(38, 128, 31, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.9); color: #0d1209; font-size: 13.5px; line-height: 1.3; text-decoration: none; animation: hero-new-flow 9s ease-in-out infinite alternate; transition: box-shadow .2s ease; }
+body.page-home .hero-new:hover { box-shadow: 0 10px 28px -10px rgba(38, 128, 31, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.9); }
+body.page-home .hero-new::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(105deg, transparent 35%, rgba(255, 255, 255, 0.85) 50%, transparent 65%); transform: translateX(-120%); animation: hero-new-sheen 6s ease-in-out 1.5s infinite; pointer-events: none; }
+body.page-home .hero-new-tag { position: relative; }
+body.page-home .hero-new-tag::before { content: ""; position: absolute; inset: 0; border-radius: inherit; background: var(--accent); z-index: -1; animation: hero-new-pulse 2.4s ease-out infinite; }
+@keyframes hero-new-flow { to { background-position: 100% 0; } }
+@keyframes hero-new-sheen { 0%, 55% { transform: translateX(-120%); } 100% { transform: translateX(120%); } }
+@keyframes hero-new-pulse { 0% { opacity: .5; transform: scale(1); } 100% { opacity: 0; transform: scale(1.7); } }
+@media (prefers-reduced-motion: reduce) { body.page-home .hero-new, body.page-home .hero-new::after, body.page-home .hero-new-tag::before { animation: none; } }
 body.page-home .hero-new-tag { flex: none; padding: 3px 10px; border-radius: 999px; background: var(--accent); color: #fff; font-size: 11.5px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; }
 body.page-home .hero-new-text { color: #51614f; }
 body.page-home .hero-new-text b { color: #0d1209; font-weight: 700; }
@@ -2231,18 +2238,19 @@ body.page-home .plan-2027-reads a:hover { text-decoration: underline; text-under
 @media (max-width: 900px) { body.page-home .plan-2027-card { grid-template-columns: 1fr; } body.page-home .plan-2027-year { padding: 28px 24px; border-right: 0; border-bottom: 1px solid rgba(13, 19, 12, 0.08); } body.page-home .plan-2027-body { padding: 26px 22px; } body.page-home .plan-2027-steps { grid-template-columns: 1fr; } }
 
 /* ---------- 2027 nudge card (homepage, once per visitor) ---------- */
-.p27-nudge { position: fixed; left: 24px; bottom: 24px; z-index: 900; width: 340px; max-width: calc(100vw - 32px); padding: 18px 18px 16px; border: 1px solid rgba(13, 19, 12, 0.1); border-radius: 18px; background: #fff; box-shadow: 0 18px 44px -18px rgba(13, 19, 12, 0.35); font-family: var(--font-body, "Inter", system-ui, sans-serif); opacity: 0; transform: translateY(18px); transition: opacity .4s ease, transform .5s cubic-bezier(.2, .8, .2, 1); }
+.p27-nudge { position: fixed; right: 24px; bottom: 24px; z-index: 900; width: 340px; max-width: calc(100vw - 32px); padding: 18px 18px 16px; border: 1px solid rgba(13, 19, 12, 0.1); border-radius: 18px; background: #fff; box-shadow: 0 18px 44px -18px rgba(13, 19, 12, 0.35); font-family: var(--font-body, "Inter", system-ui, sans-serif); opacity: 0; transform: translateY(18px); transition: opacity .4s ease, transform .5s cubic-bezier(.2, .8, .2, 1); }
 .p27-nudge.is-in { opacity: 1; transform: none; }
 .p27-nudge-tag { display: inline-block; margin: 0 0 8px; padding: 3px 10px; border-radius: 999px; background: #eaf5e2; color: #1d6a18; font-size: 11.5px; font-weight: 700; letter-spacing: .04em; }
 .p27-nudge-title { margin: 0 0 6px; padding-right: 22px; font-family: var(--font-display, "Fraunces", serif); font-size: 19px; font-weight: 600; line-height: 1.25; color: #0d1209; }
 .p27-nudge-text { margin: 0 0 14px; font-size: 13.5px; line-height: 1.5; color: #51614f; }
-.p27-nudge-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 10px 16px; }
-.p27-nudge-btn { display: inline-flex; padding: 10px 16px; border-radius: 10px; background: #26801f; color: #fff; font-size: 13.5px; font-weight: 600; text-decoration: none; }
+.p27-nudge-actions { display: flex; flex-direction: column; gap: 8px; }
+.p27-nudge-btn { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 11px 16px; border-radius: 10px; background: #26801f; color: #fff; font-size: 13.5px; font-weight: 600; text-decoration: none; }
 .p27-nudge-btn:hover { background: #1d6a18; }
-.p27-nudge-more { color: #26801f; font-size: 13.5px; font-weight: 600; text-decoration: none; }
-.p27-nudge-more:hover { text-decoration: underline; text-underline-offset: 3px; }
+.p27-nudge-wa { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 10px 16px; border: 1px solid rgba(13, 19, 12, 0.14); border-radius: 10px; background: #fff; color: #0d1209; font-size: 13.5px; font-weight: 600; text-decoration: none; }
+.p27-nudge-wa:hover { border-color: #25d366; background: #f2fcf6; }
+.p27-nudge-wa svg { width: 18px; height: 18px; color: #1ebe5b; }
 .p27-nudge-x { position: absolute; top: 8px; right: 8px; width: 28px; height: 28px; border: 0; border-radius: 50%; background: transparent; color: #51614f; font-size: 20px; line-height: 1; cursor: pointer; }
 .p27-nudge-x:hover { background: #f3f5f1; color: #0d1209; }
-@media (max-width: 720px) { .p27-nudge { left: 16px; right: 16px; width: auto; max-width: none; bottom: calc(88px + env(safe-area-inset-bottom)); } }
+@media (max-width: 720px) { .p27-nudge { left: 16px; right: 16px; width: auto; max-width: none; bottom: calc(16px + env(safe-area-inset-bottom)); } }
 @media print { .p27-nudge { display: none; } }
 @media (prefers-reduced-motion: reduce) { .p27-nudge { transition: none; } }
