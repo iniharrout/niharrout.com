@@ -243,11 +243,11 @@ const HOME_OFFERS = [
     items: ['SaaS development', 'Web applications', 'Mobile applications', 'MVP and product development'] },
 ];
 const HOME_CONSULT = [
-  ['Branding and positioning', 'Your name, look and colours, and the one clear line that says what you do.'],
-  ['Marketing strategy', 'Who to reach, what to say to them, and which channels are worth your time.'],
-  ['Sales process automation', 'Leads captured, followed up and tracked, without chasing them by hand.'],
-  ['Email marketing for sales', 'Outreach and follow-up sequences that start real conversations.'],
-  ['Blog and content automation', 'A steady publishing routine that brings in search traffic.'],
+  ['design', 'Branding and positioning', 'Your name, look and colours, and the one clear line that says what you do.'],
+  ['growth', 'Marketing strategy', 'Who to reach, what to say to them, and which channels are worth your time.'],
+  ['journey', 'Sales process automation', 'Leads captured, followed up and tracked, without chasing them by hand.'],
+  ['email', 'Email marketing for sales', 'Outreach and follow-up sequences that start real conversations.'],
+  ['seo', 'Blog and content automation', 'A steady publishing routine that brings in search traffic.'],
 ];
 const HOME_ALSO = [['Mobile app development', '/services/mobile-app-development'], ['Web development', '/services/web-application-development'], ['AI engineering', '/services/ai-product-development'], ['DevOps and cloud', '/services/devops-cloud-engineering'], ['Hire developers', '/hire'], ['All services', '/services']];
 function homeServices() {
@@ -284,17 +284,17 @@ function homeConsulting() {
   return `<!-- home:consulting -->
     <section class="home-consult ed-section" id="consulting" aria-labelledby="consulting-title">
       <div class="wrap">
-        <header class="home-consult-head">
-          <div>
+        <div class="home-consult-card">
+          <div class="home-consult-intro">
             <p class="ed-label">Consulting for startups</p>
             <h2 class="section-title" id="consulting-title">Branding, marketing and sales help for startups.</h2>
             <p>A good product still needs a clear brand and a repeatable way to sell it. I work with founders on both, and set up the tools we use at Creuto together with your team.</p>
+            <a href="#contact" class="hero-btn-primary home-consult-btn"><span>Talk about consulting</span> &rarr;</a>
           </div>
-          <a href="#contact" class="hero-btn-primary home-consult-btn"><span>Talk about consulting</span> &rarr;</a>
-        </header>
-        <ol class="home-consult-grid">
-          ${HOME_CONSULT.map(([t, d], i) => `<li><span class="home-consult-num" aria-hidden="true">0${i + 1}</span><h3>${esc(t)}</h3><p>${esc(d)}</p></li>`).join('\n          ')}
-        </ol>
+          <ul class="home-consult-list">
+            ${HOME_CONSULT.map(([d, t, x]) => `<li><span class="doodle-wrap">${doodle(d)}</span><div><h3>${esc(t)}</h3><p>${esc(x)}</p></div></li>`).join('\n            ')}
+          </ul>
+        </div>
       </div>
     </section>
     <!-- /home:consulting -->`;

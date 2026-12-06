@@ -2192,17 +2192,18 @@ body.page-home .home-hire-grid small { font-size: 14px; color: var(--ink-2, #475
 body.page-home .home-hire .home-where-pills { margin-top: 22px; }
 @media (max-width: 900px) { body.page-home .home-hire { padding: 56px 0; } body.page-home .home-hire-grid { grid-template-columns: 1fr; } }
 
-/* ---------- Homepage: consulting for startups, its own full-width band ---------- */
-body.page-home .home-consult.ed-section { background: #eaf1ff; border-top: 1px solid #c7d7fb; border-bottom: 1px solid #c7d7fb; }
-body.page-home .home-consult-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 32px; margin-bottom: 44px; }
-body.page-home .home-consult-head > div { max-width: 720px; }
-body.page-home .home-consult-head p:not(.ed-label) { margin: 14px 0 0; font-size: 1.08rem; line-height: 1.65; color: #334155; }
-body.page-home .home-consult-btn { flex: none; }
-body.page-home .home-consult-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 28px; }
-body.page-home .home-consult-grid li { padding-top: 18px; border-top: 3px solid #1d4ed8; }
-body.page-home .home-consult-num { display: block; margin-bottom: 10px; font-family: var(--font-display); font-size: 2.6rem; line-height: 1; font-weight: 700; letter-spacing: -0.03em; color: #1d4ed8; }
-body.page-home .home-consult-grid h3 { margin: 0 0 8px; font-family: var(--font-display); font-size: 1.2rem; line-height: 1.25; letter-spacing: -0.015em; color: #090d16; }
-body.page-home .home-consult-grid p { margin: 0; font-size: 0.98rem; line-height: 1.55; color: #475569; }
+/* ---------- Homepage: consulting for startups (one split card, same look as the cards above) ---------- */
+body.page-home .home-consult-card { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); border: 1px solid rgba(15, 23, 42, 0.08); border-radius: 14px; background: #fff; overflow: hidden; }
+body.page-home .home-consult-intro { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 14px; padding: 40px 36px; background: #f3f6fb; border-right: 1px solid rgba(15, 23, 42, 0.08); }
+body.page-home .home-consult-intro .ed-label { margin: 0; }
+body.page-home .home-consult-intro .section-title { margin: 0; font-size: clamp(1.6rem, 2.6vw, 2.1rem); }
+body.page-home .home-consult-intro p:not(.ed-label) { margin: 0; font-size: 1.02rem; line-height: 1.65; color: #475569; }
+body.page-home .home-consult-btn { margin-top: 8px; }
+body.page-home .home-consult-list { list-style: none; margin: 0; padding: 6px 32px; display: flex; flex-direction: column; justify-content: center; }
+body.page-home .home-consult-list li { display: flex; align-items: center; gap: 16px; padding: 12px 0; border-bottom: 1px solid rgba(15, 23, 42, 0.08); }
+body.page-home .home-consult-list li:last-child { border-bottom: 0; }
+body.page-home .home-consult-list .doodle-wrap { width: 56px; height: 56px; }
+body.page-home .home-consult-list h3 { margin: 0 0 4px; font-family: var(--font-display); font-size: 1.15rem; line-height: 1.25; letter-spacing: -0.015em; color: #090d16; }
+body.page-home .home-consult-list p { margin: 0; font-size: 0.96rem; line-height: 1.5; color: #475569; }
 body.page-home .home-also { margin-top: 26px; }
-@media (max-width: 1080px) { body.page-home .home-consult-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } body.page-home .home-consult-head { flex-direction: column; align-items: flex-start; } }
-@media (max-width: 640px) { body.page-home .home-consult-grid { grid-template-columns: 1fr; gap: 22px; } body.page-home .home-consult-head { margin-bottom: 30px; } }
+@media (max-width: 900px) { body.page-home .home-consult-card { grid-template-columns: 1fr; } body.page-home .home-consult-intro { padding: 30px 24px; border-right: 0; border-bottom: 1px solid rgba(15, 23, 42, 0.08); } body.page-home .home-consult-list { padding: 4px 22px; } }
