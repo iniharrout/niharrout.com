@@ -242,7 +242,13 @@ const HOME_OFFERS = [
     desc: 'From first idea to a live product: SaaS platforms, web and mobile apps, built to be used and improved.',
     items: ['SaaS development', 'Web applications', 'Mobile applications', 'MVP and product development'] },
 ];
-const HOME_CONSULT = ['Branding and positioning', 'Marketing strategy and content', 'Sales process automation', 'Email marketing for sales', 'Blog and content automation'];
+const HOME_CONSULT = [
+  ['Branding and positioning', 'Your name, look and colours, and the one clear line that says what you do.'],
+  ['Marketing strategy', 'Who to reach, what to say to them, and which channels are worth your time.'],
+  ['Sales process automation', 'Leads captured, followed up and tracked, without chasing them by hand.'],
+  ['Email marketing for sales', 'Outreach and follow-up sequences that start real conversations.'],
+  ['Blog and content automation', 'A steady publishing routine that brings in search traffic.'],
+];
 const HOME_ALSO = [['Mobile app development', '/services/mobile-app-development'], ['Web development', '/services/web-application-development'], ['AI engineering', '/services/ai-product-development'], ['DevOps and cloud', '/services/devops-cloud-engineering'], ['Hire developers', '/hire'], ['All services', '/services']];
 function homeServices() {
   const cards = HOME_OFFERS.map((o) => `          <article class="service-bento-card">
@@ -268,23 +274,30 @@ function homeServices() {
 ${cards}
         </div>
 
-        <div class="home-consult" id="consulting">
-          <img class="home-consult-photo" src="/assets/nihar-portrait-480.jpg" width="480" height="480" alt="Nihar Ranjan Rout, founder of Creuto" loading="lazy" decoding="async">
-          <div class="home-consult-copy">
-            <p class="ed-label">Growth consulting</p>
-            <h3 class="home-consult-title">I built Creuto. I can set up the same growth systems in your company.</h3>
-            <p>Branding, marketing and sales are what I work on at Creuto every day. I can work with your team to decide what to fix, then install the same systems with you.</p>
-            <ul class="home-consult-list">
-              ${HOME_CONSULT.map((t) => `<li>${esc(t)}</li>`).join('\n              ')}
-            </ul>
-          </div>
-          <a href="#contact" class="hero-btn-primary home-consult-btn"><span>Talk to me about it</span> &rarr;</a>
-        </div>
-
         <ul class="home-where-pills home-also" aria-label="More services">
           ${HOME_ALSO.map(([t, h]) => `<li><a href="${h}">${esc(t)}</a></li>`).join('\n          ')}
         </ul>
         <!-- /home:services -->`;
+}
+
+function homeConsulting() {
+  return `<!-- home:consulting -->
+    <section class="home-consult ed-section" id="consulting" aria-labelledby="consulting-title">
+      <div class="wrap">
+        <header class="home-consult-head">
+          <div>
+            <p class="ed-label">Consulting for startups</p>
+            <h2 class="section-title" id="consulting-title">Branding, marketing and sales help for startups.</h2>
+            <p>A good product still needs a clear brand and a repeatable way to sell it. I work with founders on both, and set up the tools we use at Creuto together with your team.</p>
+          </div>
+          <a href="#contact" class="hero-btn-primary home-consult-btn"><span>Talk about consulting</span> &rarr;</a>
+        </header>
+        <ol class="home-consult-grid">
+          ${HOME_CONSULT.map(([t, d], i) => `<li><span class="home-consult-num" aria-hidden="true">0${i + 1}</span><h3>${esc(t)}</h3><p>${esc(d)}</p></li>`).join('\n          ')}
+        </ol>
+      </div>
+    </section>
+    <!-- /home:consulting -->`;
 }
 
 let pages = 0;
@@ -307,7 +320,8 @@ for (const fam of families.filter((f) => f.existing)) {
 {
   const file = path.join(ROOT, 'index.html');
   let html = fs.readFileSync(file, 'utf8');
-  const next = html.replace(/[ \t]*<!-- home:services -->[\s\S]*?<!-- \/home:services -->/, () => homeServices());
+  let next = html.replace(/[ \t]*<!-- home:services -->[\s\S]*?<!-- \/home:services -->/, () => homeServices());
+  next = next.replace(/[ \t]*<!-- home:consulting -->[\s\S]*?<!-- \/home:consulting -->/, () => homeConsulting());
   if (next !== html) { fs.writeFileSync(file, next); updated++; }
 }
 const overview = dirBlock('All services', 'Six service families, from a first prototype to the cloud that keeps the product running.', families.map((f) => ({ heading: `<a href="${f.path}">${esc(f.name)}</a>`, items: f.items.map((it) => itemOf(f, it)) })));
