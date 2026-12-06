@@ -15,6 +15,9 @@ const path = require('path');
 const ROOT = path.resolve(__dirname, '..');
 const SITE = 'https://www.niharrout.com';
 const ORDER = [
+  'what-is-upfynd',
+  'how-to-list-your-product-on-upfynd',
+  'how-to-claim-a-product-listing-on-upfynd',
   'google-play-and-app-store-requirements-2026',
   'upi-collect-removed-what-to-use-instead',
   'who-owns-the-code-when-you-hire-a-developer',
@@ -487,8 +490,10 @@ function indexCard(p) {
 }
 
 function homeBlock() {
-  // the homepage shows the five newest guides; ORDER lists newest first
-  const [first, ...rest] = posts.slice(0, 5);
+  // the homepage shows the five newest guides for software buyers; ORDER lists newest first.
+  // Upfynd posts (for makers) stay on /blog and are featured in the hero instead.
+  const NOT_ON_HOME = new Set(['what-is-upfynd', 'how-to-list-your-product-on-upfynd', 'how-to-claim-a-product-listing-on-upfynd']);
+  const [first, ...rest] = posts.filter((p) => !NOT_ON_HOME.has(p.slug)).slice(0, 5);
   const mini = (p) => `          <a class="blog-mini" href="/blog/${p.slug}">
             <span class="blog-doodle" aria-hidden="true">${doodle(BLOG_ART[p.slug][0])}</span>
             <div><p class="blog-tag">${esc(p.category)} &middot; ${p.readMinutes} min read</p><h3>${esc(p.title)}</h3><span class="blog-more">Read the guide <i>&rarr;</i></span></div>

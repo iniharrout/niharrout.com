@@ -259,6 +259,10 @@
     "hash": "9ecf6a65db331e23",
     "date": "2026-11-22"
   },
+  "blog/how-to-claim-a-product-listing-on-upfynd/index.html": {
+    "hash": "1fe5430d70e85163",
+    "date": "2026-12-06"
+  },
   "blog/how-to-create-a-website-for-business/index.html": {
     "hash": "285e937c757a63d3",
     "date": "2026-12-06"
@@ -278,6 +282,10 @@
   "blog/how-to-hire-app-developers-in-india/index.html": {
     "hash": "a34fb798259636e1",
     "date": "2026-11-22"
+  },
+  "blog/how-to-list-your-product-on-upfynd/index.html": {
+    "hash": "d0a4a74703735838",
+    "date": "2026-12-06"
   },
   "blog/how-to-make-an-app/index.html": {
     "hash": "9135d48076534fe3",
@@ -320,7 +328,7 @@
     "date": "2026-12-06"
   },
   "blog/index.html": {
-    "hash": "384606c0e74c1cc1",
+    "hash": "e1d5e8951a6ff4a9",
     "date": "2026-12-06"
   },
   "blog/inventory-management-software-development/index.html": {
@@ -400,43 +408,47 @@
     "date": "2026-11-22"
   },
   "blog/page/10/index.html": {
-    "hash": "dd6dd07ff35ca8be",
+    "hash": "ef2758db59d2071f",
     "date": "2026-12-06"
   },
   "blog/page/11/index.html": {
-    "hash": "8f5cc7f86233db4c",
+    "hash": "2128849dd96ad5ba",
+    "date": "2026-12-06"
+  },
+  "blog/page/12/index.html": {
+    "hash": "2e9b9c72dd301ec6",
     "date": "2026-12-06"
   },
   "blog/page/2/index.html": {
-    "hash": "e7e4fb5711e22731",
+    "hash": "ffd427c37a99f86a",
     "date": "2026-12-06"
   },
   "blog/page/3/index.html": {
-    "hash": "4c2eb0220ad2f6ae",
+    "hash": "5d3b992820af2a3e",
     "date": "2026-12-06"
   },
   "blog/page/4/index.html": {
-    "hash": "aa85b1231f68aa38",
+    "hash": "4a9b831aa8151068",
     "date": "2026-12-06"
   },
   "blog/page/5/index.html": {
-    "hash": "410efb19167438ca",
+    "hash": "6a7cca25dbd4ea15",
     "date": "2026-12-06"
   },
   "blog/page/6/index.html": {
-    "hash": "5a7e743ed01f7736",
+    "hash": "8d8b64a74c32f1cf",
     "date": "2026-12-06"
   },
   "blog/page/7/index.html": {
-    "hash": "1cfe71ea2bb2e7d5",
+    "hash": "797f73e26067d2f0",
     "date": "2026-12-06"
   },
   "blog/page/8/index.html": {
-    "hash": "565fa28eafc0959a",
+    "hash": "5a0c344235424175",
     "date": "2026-12-06"
   },
   "blog/page/9/index.html": {
-    "hash": "ab08c852bdd6640d",
+    "hash": "ada0a9d5c63ce78a",
     "date": "2026-12-06"
   },
   "blog/pragmatic-enterprise-ai-workflows/index.html": {
@@ -644,39 +656,39 @@
     "date": "2026-12-06"
   },
   "blog/topic/ai/index.html": {
-    "hash": "20861a854d89ea6e",
+    "hash": "1639ebe90f43e836",
     "date": "2026-12-06"
   },
   "blog/topic/careers/index.html": {
-    "hash": "f17acbca76fcbce6",
+    "hash": "003647034cb2c5bb",
     "date": "2026-12-06"
   },
   "blog/topic/cost-and-hiring/index.html": {
-    "hash": "ee5bcd68279e5fa4",
+    "hash": "64077ee18776b45d",
     "date": "2026-12-06"
   },
   "blog/topic/industries/index.html": {
-    "hash": "dcdfd65f71e34538",
+    "hash": "c3664ac5e9517ae1",
     "date": "2026-12-06"
   },
   "blog/topic/mobile/index.html": {
-    "hash": "6b218a5bf89e80a6",
+    "hash": "fa95ae336483e962",
     "date": "2026-12-06"
   },
   "blog/topic/news/index.html": {
-    "hash": "45a227af2dfbc327",
-    "date": "2026-11-27"
+    "hash": "9bc46d3530d02c80",
+    "date": "2026-12-06"
   },
   "blog/topic/product/index.html": {
-    "hash": "de72e3a42f99a3e0",
+    "hash": "8f92dd4e23a9de36",
     "date": "2026-12-06"
   },
   "blog/topic/software-and-cloud/index.html": {
-    "hash": "172b769ef9cf9324",
+    "hash": "bf3b72188fab958b",
     "date": "2026-12-06"
   },
   "blog/topic/top-companies/index.html": {
-    "hash": "431d63c6768f8c1f",
+    "hash": "7e3cb24609617929",
     "date": "2026-12-06"
   },
   "blog/ui-ux-designer-portfolio-tips/index.html": {
@@ -717,6 +729,10 @@
   },
   "blog/what-is-rag-in-ai/index.html": {
     "hash": "564ec3fc3f3c52cb",
+    "date": "2026-12-06"
+  },
+  "blog/what-is-upfynd/index.html": {
+    "hash": "e7313f9b22da4816",
     "date": "2026-12-06"
   },
   "blog/whatsapp-business-api-guide/index.html": {
@@ -840,7 +856,7 @@
     "date": "2026-12-06"
   },
   "index.html": {
-    "hash": "e806c8b84081daff",
+    "hash": "1fd32560d8ff298c",
     "date": "2026-12-06"
   },
   "industries/agriculture/index.html": {
