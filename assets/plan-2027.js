@@ -29,7 +29,7 @@
   card.hidden = true;
   card.setAttribute('aria-label', 'Planning for 2027');
   card.innerHTML =
-    '<span class="p27-nudge-tag">Planning for 2027</span>' +
+    '<span class="p27-nudge-tag">Planning for 2027' + (window.NY && window.NY.text ? ' &middot; ' + window.NY.text : '') + '</span>' +
     '<p class="p27-nudge-title">What are you building in 2027?</p>' +
     '<p class="p27-nudge-text">Book a free 30-minute call and get a written proposal within 24 hours.</p>' +
     '<div class="p27-nudge-actions">' +

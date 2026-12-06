@@ -2264,7 +2264,8 @@ body.page-home .plan-2027-reads a:hover { text-decoration: underline; text-under
   .p27-fab { right: 16px; bottom: calc(16px + env(safe-area-inset-bottom)); height: 48px; padding: 0 16px; }
   .p27-fab-long { display: none; } .p27-fab-short { display: inline; }
   .p27-nudge { left: 16px; right: 16px; width: auto; max-width: none; bottom: calc(76px + env(safe-area-inset-bottom)); padding: 14px 14px 12px; }
-  .p27-nudge-tag, .p27-nudge-text { display: none; }
+  .p27-nudge-text { display: none; }
+  .p27-nudge-tag { margin-bottom: 6px; }
   .p27-nudge-title { margin: 0 0 10px; font-size: 17px; }
   .p27-nudge-actions { flex-direction: row; }
   .p27-nudge-btn, .p27-nudge-wa { flex: 1 1 0; padding: 10px 8px; font-size: 13px; text-align: center; }
@@ -2272,3 +2273,15 @@ body.page-home .plan-2027-reads a:hover { text-decoration: underline; text-under
 }
 @media print { .p27-fab, .p27-nudge { display: none; } }
 @media (prefers-reduced-motion: reduce) { .p27-fab, .p27-nudge { transition: none; } .p27-fab-dot::after { animation: none; } }
+
+/* ---------- New Year touches (switched on by new-year.js until 15 Jan 2027) ---------- */
+body.page-home .plan-2027-count { align-self: flex-start; margin: 0; padding: 5px 12px; border: 1px solid rgba(38, 128, 31, 0.25); border-radius: 999px; background: rgba(255, 255, 255, 0.7); color: #1d6a18; font-size: 12.5px; font-weight: 700; letter-spacing: .02em; }
+body.page-home .plan-2027-count[hidden] { display: none; }
+html.ny-on body.page-home .plan-2027-year { overflow: hidden; }
+html.ny-on body.page-home .plan-2027-num { background: linear-gradient(100deg, #26801f 0%, #26801f 38%, #56b11b 50%, #e3b341 56%, #26801f 68%, #26801f 100%) 0 0 / 250% 100%; -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: transparent; animation: ny-shimmer 6s ease-in-out infinite; }
+html.ny-on body.page-home .plan-2027-year::before, html.ny-on body.page-home .plan-2027-year::after { content: ""; position: absolute; inset: 0; pointer-events: none; background-repeat: no-repeat; opacity: 0; }
+html.ny-on body.page-home .plan-2027-year::before { background-image: radial-gradient(circle, #e3b341 0 2.5px, transparent 3.5px), radial-gradient(circle, #56b11b 0 2px, transparent 3px), radial-gradient(circle, #e3b341 0 2px, transparent 3px); background-size: 12px 12px, 10px 10px, 8px 8px; background-position: 18% 14%, 78% 22%, 62% 80%; animation: ny-twinkle 3.2s ease-in-out infinite; }
+html.ny-on body.page-home .plan-2027-year::after { background-image: radial-gradient(circle, #56b11b 0 2px, transparent 3px), radial-gradient(circle, #e3b341 0 2.5px, transparent 3.5px), radial-gradient(circle, #26801f 0 2px, transparent 3px); background-size: 10px 10px, 12px 12px, 8px 8px; background-position: 84% 62%, 30% 88%, 10% 52%; animation: ny-twinkle 3.2s ease-in-out 1.6s infinite; }
+@keyframes ny-shimmer { 0%, 20% { background-position: 100% 0; } 80%, 100% { background-position: 0 0; } }
+@keyframes ny-twinkle { 0%, 100% { opacity: 0; transform: scale(.6); } 50% { opacity: 1; transform: scale(1.15); } }
+@media (prefers-reduced-motion: reduce) { html.ny-on body.page-home .plan-2027-num { animation: none; background-position: 0 0; } html.ny-on body.page-home .plan-2027-year::before, html.ny-on body.page-home .plan-2027-year::after { animation: none; opacity: .8; } }
