@@ -43,6 +43,10 @@
     "hash": "aa499493b1e62b85",
     "date": "2026-12-06"
   },
+  "blog/api-integration-cost/index.html": {
+    "hash": "89622cf7d6138e37",
+    "date": "2026-12-06"
+  },
   "blog/app-admin-panel-development/index.html": {
     "hash": "aeb8d1b8ad6e46af",
     "date": "2026-12-06"
@@ -135,6 +139,10 @@
     "hash": "49d22dc0d655b88a",
     "date": "2026-11-27"
   },
+  "blog/hidden-costs-of-app-development/index.html": {
+    "hash": "eba1662198c4a0e3",
+    "date": "2026-12-06"
+  },
   "blog/hire-development-team-in-india-from-australia/index.html": {
     "hash": "86f186850525ff69",
     "date": "2026-11-22"
@@ -142,6 +150,10 @@
   "blog/hire-development-team-in-india-from-canada/index.html": {
     "hash": "6826bb6acdc9db7e",
     "date": "2026-11-22"
+  },
+  "blog/hire-development-team-in-india-from-new-zealand/index.html": {
+    "hash": "fae6e30f611d5812",
+    "date": "2026-12-06"
   },
   "blog/hire-development-team-in-india-from-singapore/index.html": {
     "hash": "5066062be65a3a86",
@@ -243,6 +255,10 @@
     "hash": "34e097f65b46d34e",
     "date": "2026-12-06"
   },
+  "blog/how-to-build-construction-management-software/index.html": {
+    "hash": "6bc0f4c82c728248",
+    "date": "2026-11-30"
+  },
   "blog/how-to-choose-a-software-development-company/index.html": {
     "hash": "8eb3fc927e8085ba",
     "date": "2026-11-22"
@@ -291,6 +307,10 @@
     "hash": "9135d48076534fe3",
     "date": "2026-12-06"
   },
+  "blog/how-to-measure-ai-roi/index.html": {
+    "hash": "6f368ffca5fe6efe",
+    "date": "2026-12-02"
+  },
   "blog/how-to-outsource-software-development/index.html": {
     "hash": "994cac5b4b4b0ad0",
     "date": "2026-11-22"
@@ -323,12 +343,16 @@
     "hash": "ebfe792da2d01d68",
     "date": "2026-12-06"
   },
+  "blog/hrms-software-development/index.html": {
+    "hash": "2eec85789df2624d",
+    "date": "2026-12-01"
+  },
   "blog/in-app-purchases-and-app-store-fees/index.html": {
     "hash": "84b2a67f7b76c09c",
     "date": "2026-12-06"
   },
   "blog/index.html": {
-    "hash": "e1d5e8951a6ff4a9",
+    "hash": "a98aef302731053a",
     "date": "2026-12-06"
   },
   "blog/inventory-management-software-development/index.html": {
@@ -391,6 +415,10 @@
     "hash": "d14a4593f74a9828",
     "date": "2026-11-27"
   },
+  "blog/offline-first-mobile-app-development/index.html": {
+    "hash": "81fde311c6bbe605",
+    "date": "2026-12-06"
+  },
   "blog/offshore-development-center/index.html": {
     "hash": "35b3837fb6a6f38b",
     "date": "2026-12-06"
@@ -408,52 +436,60 @@
     "date": "2026-11-22"
   },
   "blog/page/10/index.html": {
-    "hash": "ef2758db59d2071f",
+    "hash": "7ab690cbbee80490",
     "date": "2026-12-06"
   },
   "blog/page/11/index.html": {
-    "hash": "2128849dd96ad5ba",
+    "hash": "c515861e1f8e955b",
     "date": "2026-12-06"
   },
   "blog/page/12/index.html": {
-    "hash": "2e9b9c72dd301ec6",
+    "hash": "0c22672c20055ca8",
     "date": "2026-12-06"
   },
   "blog/page/2/index.html": {
-    "hash": "ffd427c37a99f86a",
+    "hash": "2d21844aa514a945",
     "date": "2026-12-06"
   },
   "blog/page/3/index.html": {
-    "hash": "5d3b992820af2a3e",
+    "hash": "26e384f995afcdef",
     "date": "2026-12-06"
   },
   "blog/page/4/index.html": {
-    "hash": "4a9b831aa8151068",
+    "hash": "b81ee36cf13fc33f",
     "date": "2026-12-06"
   },
   "blog/page/5/index.html": {
-    "hash": "6a7cca25dbd4ea15",
+    "hash": "d9aeb6f95de432f5",
     "date": "2026-12-06"
   },
   "blog/page/6/index.html": {
-    "hash": "8d8b64a74c32f1cf",
+    "hash": "4f209dd68f943fec",
     "date": "2026-12-06"
   },
   "blog/page/7/index.html": {
-    "hash": "797f73e26067d2f0",
+    "hash": "326bee2b89aea896",
     "date": "2026-12-06"
   },
   "blog/page/8/index.html": {
-    "hash": "5a0c344235424175",
+    "hash": "40b9593024174c5c",
     "date": "2026-12-06"
   },
   "blog/page/9/index.html": {
-    "hash": "ada0a9d5c63ce78a",
+    "hash": "47ffad0cc1e3ab70",
+    "date": "2026-12-06"
+  },
+  "blog/paid-pilot-project-before-hiring-a-development-team/index.html": {
+    "hash": "2ddb702b29b66be2",
     "date": "2026-12-06"
   },
   "blog/pragmatic-enterprise-ai-workflows/index.html": {
     "hash": "0f99ba63baebceac",
     "date": "2026-11-22"
+  },
+  "blog/product-roadmap-after-mvp/index.html": {
+    "hash": "194a66b559dfb43d",
+    "date": "2026-11-28"
   },
   "blog/product-scoping-framework-kill-feature-bloat/index.html": {
     "hash": "de27561cb1ecc537",
@@ -656,39 +692,39 @@
     "date": "2026-12-06"
   },
   "blog/topic/ai/index.html": {
-    "hash": "1639ebe90f43e836",
+    "hash": "695407df3e267fba",
     "date": "2026-12-06"
   },
   "blog/topic/careers/index.html": {
-    "hash": "003647034cb2c5bb",
+    "hash": "39f0fbb5af5ce7a8",
     "date": "2026-12-06"
   },
   "blog/topic/cost-and-hiring/index.html": {
-    "hash": "64077ee18776b45d",
+    "hash": "3fbd49fe25887183",
     "date": "2026-12-06"
   },
   "blog/topic/industries/index.html": {
-    "hash": "c3664ac5e9517ae1",
+    "hash": "c6ef397a407e1f8f",
     "date": "2026-12-06"
   },
   "blog/topic/mobile/index.html": {
-    "hash": "fa95ae336483e962",
+    "hash": "4640153f85603908",
     "date": "2026-12-06"
   },
   "blog/topic/news/index.html": {
-    "hash": "9bc46d3530d02c80",
+    "hash": "84595752364311f8",
     "date": "2026-12-06"
   },
   "blog/topic/product/index.html": {
-    "hash": "8f92dd4e23a9de36",
+    "hash": "395120ed491ac9fa",
     "date": "2026-12-06"
   },
   "blog/topic/software-and-cloud/index.html": {
-    "hash": "bf3b72188fab958b",
+    "hash": "94c010b017214a58",
     "date": "2026-12-06"
   },
   "blog/topic/top-companies/index.html": {
-    "hash": "7e3cb24609617929",
+    "hash": "8b2a20c342f78d47",
     "date": "2026-12-06"
   },
   "blog/ui-ux-designer-portfolio-tips/index.html": {
@@ -856,7 +892,7 @@
     "date": "2026-12-06"
   },
   "index.html": {
-    "hash": "a8028c8dbdbfb306",
+    "hash": "f15d3756fef3d82c",
     "date": "2026-12-06"
   },
   "industries/agriculture/index.html": {
