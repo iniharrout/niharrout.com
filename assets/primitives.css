@@ -182,10 +182,9 @@ html body:not(#_) .tool-card-art { display: block; width: 88px; height: 88px; ma
 
 
 /* ================= Lighter look (Dec 2026) =================
-   Inter headings at medium weight, a warm off-white page, a fresher green, no tinted grey bands.
+   the heading font stays Fraunces; a warm off-white page, a fresher green, no tinted grey bands.
    Last in the cascade on purpose: it overrides the earlier page tokens. */
 :root, html body.page-home, html body.ed-page {
-  --font-display: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   --paper: #fdfdfc;
   --paper-2: #fdfdfc;
   --accent: #26801f;
@@ -193,7 +192,5 @@ html body:not(#_) .tool-card-art { display: block; width: 88px; height: 88px; ma
   --prim-accent: #26801f;
   --prim-accent-hover: #1d6a18;
 }
-html body:not(#_) :is(h1, h2, h3, h4) { font-weight: 500; letter-spacing: -0.03em; text-wrap: balance; }
-html body:not(#_).page-home .hero-title { font-weight: 500; letter-spacing: -0.04em; }
 html body.page-home main > #services, html body.page-home main > #technology, html body.page-home main > #testimonials, html body.page-home main > #insights, html body.page-home main > #faq, html body.page-home .testimonials-section, html body.page-home .faq2 { background: var(--paper); }
 body.page-home .ed-section { border-top-color: rgba(13, 19, 12, 0.06); }

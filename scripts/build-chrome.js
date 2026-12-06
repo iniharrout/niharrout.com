@@ -27,7 +27,7 @@ const FONT_FAMILIES = 'family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;
 const fontLink = (extra) => `<link rel="stylesheet" href="https://fonts.googleapis.com/css2?${extra}${FONT_FAMILIES}&amp;display=swap">`;
 const FONT_LINK_RE = /[ \t]*<link\b[^>]*\bhref="https:\/\/fonts\.googleapis\.com\/css2\?[^"]*"[^>]*>\n?/g;
 // Shared buttons, section labels and type, loaded last so it wins over older page styles.
-const PRIM_CSS = '<link rel="stylesheet" href="/assets/primitives.css?v=p8-g5">';
+const PRIM_CSS = '<link rel="stylesheet" href="/assets/primitives.css?v=p8-g6">';
 
 const block = (name, body) => `<!-- chrome:${name} -->\n${body}\n<!-- /chrome:${name} -->`;
 const markerRe = (name) => new RegExp(`<!-- chrome:${name} -->[\\s\\S]*?<!-- /chrome:${name} -->`);
