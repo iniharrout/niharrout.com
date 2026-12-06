@@ -268,16 +268,17 @@ function homeServices() {
 ${cards}
         </div>
 
-        <div class="home-consult is-dark" id="consulting">
+        <div class="home-consult" id="consulting">
+          <img class="home-consult-photo" src="/assets/nihar-portrait-480.jpg" width="480" height="480" alt="Nihar Ranjan Rout, founder of Creuto" loading="lazy" decoding="async">
           <div class="home-consult-copy">
             <p class="ed-label">Growth consulting</p>
             <h3 class="home-consult-title">I built Creuto. I can set up the same growth systems in your company.</h3>
-            <p>Branding, marketing and sales are what I work on at Creuto every day, with the email, follow-up and blog systems we use ourselves. If your product is good but the way you sell it is inconsistent, I can work with your team to decide what to fix, then install those systems with you.</p>
-            <a href="#contact" class="hero-btn-primary home-consult-btn"><span>Talk to me about it</span> &rarr;</a>
+            <p>Branding, marketing and sales are what I work on at Creuto every day. I can work with your team to decide what to fix, then install the same systems with you.</p>
+            <ul class="home-consult-list">
+              ${HOME_CONSULT.map((t) => `<li>${esc(t)}</li>`).join('\n              ')}
+            </ul>
           </div>
-          <ul class="home-consult-list">
-            ${HOME_CONSULT.map((t) => `<li>${CHECK}${esc(t)}</li>`).join('\n            ')}
-          </ul>
+          <a href="#contact" class="hero-btn-primary home-consult-btn"><span>Talk to me about it</span> &rarr;</a>
         </div>
 
         <ul class="home-where-pills home-also" aria-label="More services">
