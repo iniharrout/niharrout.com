@@ -1,6 +1,6 @@
 /**
  * NiharRout.com - Official Design System Architecture (2025/2026)
- * Palette: Emerald (#1f6a22), Warm Porcelain (#f4f5f4),
+ * Palette: Emerald (#26801f), Warm Porcelain (#f4f5f4),
  *          Warm Alabaster (#f4f5f4), Pure White (#ffffff), Deep Charcoal (#18181a)
  * Typography: Modern Geometric Sans + Clean Editorial Serif
  */
@@ -17,11 +17,11 @@
   --font-mono: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 
   /* Palette */
-  --hs-brand: #1f6a22;
-  --hs-brand-hover: #14511a;
+  --hs-brand: #26801f;
+  --hs-brand-hover: #1d6a18;
   --hs-brand-pressed: #0d100d;
   --hs-brand-tint: #f0f7ef;
-  --hs-brand-glow: rgba(31, 106, 34, 0.22);
+  --hs-brand-glow: rgba(38, 128, 31, 0.22);
 
   /* Backgrounds */
   --hs-bg-01: #f4f5f4;          /* Warm porcelain canvas */
@@ -42,14 +42,14 @@
   --hs-border-01: rgba(0, 0, 0, 0.14);
   --hs-border-02: rgba(0, 0, 0, 0.08);
   --hs-border-03: #e7eae6;       /* Signature warm border */
-  --hs-border-active: #1f6a22;
+  --hs-border-active: #26801f;
 
   /* Accents */
-  --hs-mint: #1f6a22;
+  --hs-mint: #26801f;
   --hs-mint-tint: #f0f7ef;
   --hs-purple: #6e44ff;
   --hs-purple-tint: #f1edff;
-  --hs-teal: #1f6a22;
+  --hs-teal: #26801f;
   --hs-teal-tint: #f0f7ef;
 
   /* Radii */
@@ -189,7 +189,7 @@ p {
   text-transform: uppercase;
   color: var(--hs-brand);
   background-color: var(--hs-brand-tint);
-  border: 1px solid rgba(31, 106, 34, 0.18);
+  border: 1px solid rgba(38, 128, 31, 0.18);
   padding: 5px 12px;
   border-radius: var(--hs-radius-pill);
   margin-bottom: 20px;
@@ -242,14 +242,14 @@ p {
   background-color: var(--hs-brand);
   color: #ffffff;
   border-color: var(--hs-brand);
-  box-shadow: 0 2px 6px rgba(31, 106, 34, 0.22);
+  box-shadow: 0 2px 6px rgba(38, 128, 31, 0.22);
 }
 
 .cl-button.-primary:hover {
   background-color: var(--hs-brand-hover);
   border-color: var(--hs-brand-hover);
   color: #ffffff;
-  box-shadow: 0 4px 14px rgba(31, 106, 34, 0.32);
+  box-shadow: 0 4px 14px rgba(38, 128, 31, 0.32);
   transform: translateY(-1px);
 }
 
@@ -447,7 +447,7 @@ p {
   width: 32px;
   height: 32px;
   border-radius: 8px;
-  background: rgba(31, 106, 34, 0.1);
+  background: rgba(38, 128, 31, 0.1);
   color: var(--hs-brand);
   display: flex;
   align-items: center;
@@ -458,7 +458,7 @@ p {
 }
 
 .dropdown-item:hover .dropdown-icon-wrap {
-  background: rgba(31, 106, 34, 0.18);
+  background: rgba(38, 128, 31, 0.18);
   transform: scale(1.06);
 }
 
@@ -498,7 +498,7 @@ p {
   padding: 5px 12px;
   border-radius: var(--hs-radius-pill);
   background-color: var(--hs-brand-tint);
-  border: 1px solid rgba(31, 106, 34, 0.2);
+  border: 1px solid rgba(38, 128, 31, 0.2);
   color: var(--hs-brand);
   font-size: 11.5px;
   font-weight: 700;
@@ -705,7 +705,7 @@ p {
   font-weight: 700;
   color: var(--hs-brand);
   background: var(--hs-brand-tint);
-  border: 1px solid rgba(31, 106, 34, 0.15);
+  border: 1px solid rgba(38, 128, 31, 0.15);
   width: 32px;
   height: 32px;
   border-radius: 6px;
@@ -757,7 +757,7 @@ p {
 .service-card-clean:hover {
   transform: translateY(-3px);
   box-shadow: var(--hs-shadow-md);
-  border-color: rgba(31, 106, 34, 0.35);
+  border-color: rgba(38, 128, 31, 0.35);
 }
 
 .service-top-meta {
@@ -928,7 +928,7 @@ p {
   font-weight: 600;
   color: var(--hs-mint);
   background: var(--hs-mint-tint);
-  border: 1px solid rgba(31, 106, 34, 0.15);
+  border: 1px solid rgba(38, 128, 31, 0.15);
   padding: 3px 8px;
   border-radius: 4px;
 }
@@ -1075,15 +1075,15 @@ p {
 .faq-item-minimal:hover,
 .faq-item-excited:hover,
 .faq-item:hover {
-  border-color: rgba(31, 106, 34, 0.35);
+  border-color: rgba(38, 128, 31, 0.35);
   box-shadow: 0 4px 18px rgba(0, 0, 0, 0.04);
 }
 
 .faq-item-minimal.open,
 .faq-item-excited.open,
 .faq-item.open {
-  border-color: rgba(31, 106, 34, 0.45);
-  box-shadow: 0 8px 24px rgba(31, 106, 34, 0.08);
+  border-color: rgba(38, 128, 31, 0.45);
+  box-shadow: 0 8px 24px rgba(38, 128, 31, 0.08);
 }
 
 .faq-question-btn,
@@ -1134,7 +1134,7 @@ p {
 .faq-item.open .faq-icon,
 .faq-item.open .faq-toggle-sign {
   transform: rotate(45deg);
-  background: rgba(31, 106, 34, 0.12);
+  background: rgba(38, 128, 31, 0.12);
   color: var(--hs-brand);
 }
 
@@ -1266,7 +1266,7 @@ p {
 .form-select:focus,
 .form-textarea:focus {
   border-color: var(--hs-brand);
-  box-shadow: 0 0 0 3px rgba(31, 106, 34, 0.12);
+  box-shadow: 0 0 0 3px rgba(38, 128, 31, 0.12);
 }
 
 .form-textarea {
@@ -1827,7 +1827,7 @@ p {
 .blog-card:hover {
   transform: translateY(-4px);
   box-shadow: 0 16px 36px rgba(0, 0, 0, 0.06);
-  border-color: rgba(31, 106, 34, 0.35);
+  border-color: rgba(38, 128, 31, 0.35);
 }
 
 .blog-card-thumb {
@@ -1869,7 +1869,7 @@ p {
   text-transform: uppercase;
   letter-spacing: 0.05em;
   color: var(--hs-brand);
-  background: rgba(31, 106, 34, 0.08);
+  background: rgba(38, 128, 31, 0.08);
   padding: 4px 10px;
   border-radius: var(--hs-radius-pill);
 }
@@ -2102,7 +2102,7 @@ p {
 
 .blog-callout {
   background: #f4f5f4;
-  border: 1px solid rgba(31, 106, 34, 0.25);
+  border: 1px solid rgba(38, 128, 31, 0.25);
   border-radius: 16px;
   padding: 24px 28px;
   margin: 36px 0;
@@ -2250,7 +2250,7 @@ p {
 .cap-card:hover {
   transform: translateY(-4px);
   border-color: var(--hs-brand);
-  box-shadow: 0 16px 36px rgba(31, 106, 34, 0.09);
+  box-shadow: 0 16px 36px rgba(38, 128, 31, 0.09);
 }
 
 .cap-icon {
@@ -2258,7 +2258,7 @@ p {
   height: 50px;
   border-radius: 12px;
   background: #f0f7ef;
-  border: 1px solid rgba(31, 106, 34, 0.2);
+  border: 1px solid rgba(38, 128, 31, 0.2);
   color: var(--hs-brand);
   display: flex;
   align-items: center;
@@ -2348,7 +2348,7 @@ p {
   width: 40px;
   height: 40px;
   border-radius: 50%;
-  background: rgba(31, 106, 34, 0.1);
+  background: rgba(38, 128, 31, 0.1);
   color: var(--hs-brand);
   font-family: var(--font-display);
   font-size: 18px;
@@ -2463,7 +2463,7 @@ p {
 
 .techstack-pill:hover {
   background: #ffffff;
-  border-color: rgba(31, 106, 34, 0.4);
+  border-color: rgba(38, 128, 31, 0.4);
   transform: translateY(-1px);
 }
 

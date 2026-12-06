@@ -1,5 +1,5 @@
 /* Book a Call pop-up: Google Calendar's appointment page inside a dialog (assets/schedule-popup.js). Standalone. */
-.sp-dialog { --sp-ink: #0d130c; --sp-ink-3: #70826d; --sp-rule: rgba(23, 36, 21, 0.1); --sp-blue: #1f6a22;
+.sp-dialog { --sp-ink: #0d130c; --sp-ink-3: #70826d; --sp-rule: rgba(23, 36, 21, 0.1); --sp-blue: #26801f;
   padding: 0; border: 0; border-radius: 26px; width: min(940px, calc(100vw - 48px)); max-width: none; height: min(90vh, 780px); background: #fff; color: var(--sp-ink); overflow: hidden;
   font-family: 'Inter', system-ui, -apple-system, sans-serif; box-shadow: 0 50px 120px -30px rgba(13, 19, 12, 0.55); }
 .sp-dialog[open] { display: flex; flex-direction: column; animation: sp-pop .26s cubic-bezier(.2, .8, .2, 1); }

@@ -12,9 +12,9 @@
   --tool-ink-3: #676154;
   --tool-rule: #d6cdb9;
   --tool-rule-dark: #1d1b18;
-  --tool-accent: #1f6a22;
+  --tool-accent: #26801f;
   --tool-accent-tint: #f0f7ef;
-  --tool-accent-hover: #14511a;
+  --tool-accent-hover: #1d6a18;
   --tool-radius: 4px;
   /* Labels, tags and small numbers use the body sans; true monospace is kept only for the product mock-ups (hero-demo.css, blueprint.css). */
   --tool-mono: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -1413,7 +1413,7 @@
 .btn-editor-primary:hover {
   background: var(--tool-accent-hover);
   border-color: var(--tool-accent-hover);
-  box-shadow: 0 2px 8px rgba(31, 106, 34, 0.25);
+  box-shadow: 0 2px 8px rgba(38, 128, 31, 0.25);
 }
 
 /* Hook Meter & Stats Card */
@@ -1471,7 +1471,7 @@
 .hook-progress-bar {
   height: 100%;
   width: 0%;
-  background: #1f6a22;
+  background: #26801f;
   transition: width 0.2s ease, background-color 0.2s ease;
   border-radius: 3px;
 }

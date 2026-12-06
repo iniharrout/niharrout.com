@@ -11,8 +11,8 @@
  */
 
 :root {
-  --prim-accent: #1f6a22;
-  --prim-accent-hover: #14511a;
+  --prim-accent: #26801f;
+  --prim-accent-hover: #1d6a18;
   --prim-ink: #0d100d;
   --prim-label: #51614f;
   --prim-line: #d4d9d3;
@@ -135,7 +135,7 @@ button, input, select, textarea { font-family: inherit; }
 :root {
   --d-ink: #1e341b;
   --d-blue: #9fd67f;
-  --d-deep: #1f6a22;
+  --d-deep: #26801f;
   --d-sky: #f0f7ef;
   --d-sun: #fff4d6;
   --d-peach: #ffeee6;
@@ -180,3 +180,20 @@ html body:not(#_) .tool-card-art { display: block; width: 88px; height: 88px; ma
   html body:not(#_) article table { display: block; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
 }
 
+
+/* ================= Lighter look (Dec 2026) =================
+   Inter headings at medium weight, a warm off-white page, a fresher green, no tinted grey bands.
+   Last in the cascade on purpose: it overrides the earlier page tokens. */
+:root, html body.page-home, html body.ed-page {
+  --font-display: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --paper: #fdfdfc;
+  --paper-2: #fdfdfc;
+  --accent: #26801f;
+  --accent-deep: #1d6a18;
+  --prim-accent: #26801f;
+  --prim-accent-hover: #1d6a18;
+}
+html body:not(#_) :is(h1, h2, h3, h4) { font-weight: 500; letter-spacing: -0.03em; text-wrap: balance; }
+html body:not(#_).page-home .hero-title { font-weight: 500; letter-spacing: -0.04em; }
+html body.page-home main > #services, html body.page-home main > #technology, html body.page-home main > #testimonials, html body.page-home main > #insights, html body.page-home main > #faq, html body.page-home .testimonials-section, html body.page-home .faq2 { background: var(--paper); }
+body.page-home .ed-section { border-top-color: rgba(13, 19, 12, 0.06); }

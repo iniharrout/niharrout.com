@@ -3,7 +3,7 @@
  * header/footer markers and the closing scripts. Used by scripts/build-careers.js and scripts/build-work-index.js.
  */
 const SITE = 'https://www.niharrout.com';
-const CSS = '/assets/work-with-me.css?v=w19-g1';
+const CSS = '/assets/work-with-me.css?v=w19-g4';
 
 const esc = (t) => String(t).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const ld = (obj) => JSON.stringify(obj, null, 2).replace(/<\//g, '<\\/');
@@ -47,7 +47,7 @@ function head({ title, description, canonical, graph, image }) {
   <script type="application/ld+json">
 ${ld({ '@context': 'https://schema.org', '@graph': graph })}
   </script>
-  <link rel="stylesheet" href="/assets/chrome.css?v=61-g1">
+  <link rel="stylesheet" href="/assets/chrome.css?v=61-g4">
   <script src="/assets/chrome.js?v=20" defer></script>
 </head>
 <body class="wwm">
