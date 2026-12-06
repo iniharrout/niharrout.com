@@ -4,7 +4,7 @@
  * so a changed file is a new URL and never served stale.
  * Forms, the /api endpoints and other sites are never touched.
  * Bump VERSION to clear every cache on the next visit. */
-const VERSION = 'v5';
+const VERSION = 'v6';
 const PAGES = 'pages-' + VERSION;
 const ASSETS = 'assets-' + VERSION;
 const OFFLINE = '/offline';
