@@ -2263,7 +2263,12 @@ body.page-home .plan-2027-reads a:hover { text-decoration: underline; text-under
 @media (max-width: 720px) {
   .p27-fab { right: 16px; bottom: calc(16px + env(safe-area-inset-bottom)); height: 48px; padding: 0 16px; }
   .p27-fab-long { display: none; } .p27-fab-short { display: inline; }
-  .p27-nudge { left: 16px; right: 16px; width: auto; max-width: none; bottom: calc(76px + env(safe-area-inset-bottom)); }
+  .p27-nudge { left: 16px; right: 16px; width: auto; max-width: none; bottom: calc(76px + env(safe-area-inset-bottom)); padding: 14px 14px 12px; }
+  .p27-nudge-tag, .p27-nudge-text { display: none; }
+  .p27-nudge-title { margin: 0 0 10px; font-size: 17px; }
+  .p27-nudge-actions { flex-direction: row; }
+  .p27-nudge-btn, .p27-nudge-wa { flex: 1 1 0; padding: 10px 8px; font-size: 13px; text-align: center; }
+  .p27-nudge-wa svg { display: none; }
 }
 @media print { .p27-fab, .p27-nudge { display: none; } }
 @media (prefers-reduced-motion: reduce) { .p27-fab, .p27-nudge { transition: none; } .p27-fab-dot::after { animation: none; } }
