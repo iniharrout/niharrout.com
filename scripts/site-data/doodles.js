@@ -204,6 +204,7 @@ function doodle(name, cls = 'doodle', tone = toneOf(name)) {
 
 // ---- blog cover scenes: a main doodle and a smaller supporting one on a soft panel (480 x 300 canvas)
 const BLOG_ART = {
+  'how-to-write-a-prd-for-ai-features': ['prd', 'ai', 'sun'],
   'what-is-upfynd': ['growth', 'team', 'peach'],
   'how-to-list-your-product-on-upfynd': ['rocket', 'check', 'sky'],
   'how-to-claim-a-product-listing-on-upfynd': ['access', 'check', 'sun'],
