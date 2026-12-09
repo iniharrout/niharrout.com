@@ -15,6 +15,7 @@ const path = require('path');
 const ROOT = path.resolve(__dirname, '..');
 const SITE = 'https://www.niharrout.com';
 const ORDER = [
+  'how-to-build-a-car-rental-app',
   'how-to-write-a-prd-for-ai-features',
   'what-is-upfynd',
   'how-to-list-your-product-on-upfynd',
