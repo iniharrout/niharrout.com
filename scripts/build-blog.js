@@ -15,6 +15,7 @@ const path = require('path');
 const ROOT = path.resolve(__dirname, '..');
 const SITE = 'https://www.niharrout.com';
 const ORDER = [
+  'hire-development-team-in-india-from-vietnam',
   'field-service-management-software-development',
   'how-to-build-a-car-rental-app',
   'how-to-write-a-prd-for-ai-features',
