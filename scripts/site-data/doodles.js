@@ -204,6 +204,7 @@ function doodle(name, cls = 'doodle', tone = toneOf(name)) {
 
 // ---- blog cover scenes: a main doodle and a smaller supporting one on a soft panel (480 x 300 canvas)
 const BLOG_ART = {
+  'do-you-need-a-cto-to-build-an-app': ['team', 'question', 'peach'],
   'hire-development-team-in-india-from-vietnam': ['remote', 'check', 'sky'],
   'field-service-management-software-development': ['on-demand', 'dashboard', 'sun'],
   'how-to-build-a-car-rental-app': ['automotive', 'calendar', 'peach'],
