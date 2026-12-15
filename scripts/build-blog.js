@@ -15,7 +15,7 @@ const path = require('path');
 const ROOT = path.resolve(__dirname, '..');
 const SITE = 'https://www.niharrout.com';
 const ORDER = [
-  'do-you-need-a-cto-to-build-an-app',
+  'push-notifications-for-mobile-apps', 'do-you-need-a-cto-to-build-an-app',
   'hire-development-team-in-india-from-vietnam',
   'field-service-management-software-development',
   'how-to-build-a-car-rental-app',
