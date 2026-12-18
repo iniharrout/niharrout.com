@@ -15,6 +15,7 @@ const path = require('path');
 const ROOT = path.resolve(__dirname, '..');
 const SITE = 'https://www.niharrout.com';
 const ORDER = [
+  'what-to-prepare-before-hiring-an-app-developer',
   'saas-development-cost',
   'ai-data-privacy-for-business', 'push-notifications-for-mobile-apps', 'do-you-need-a-cto-to-build-an-app',
   'hire-development-team-in-india-from-vietnam',
