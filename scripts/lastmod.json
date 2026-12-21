@@ -380,8 +380,8 @@
     "date": "2026-12-06"
   },
   "blog/index.html": {
-    "hash": "0806b288650ebefd",
-    "date": "2026-12-20"
+    "hash": "e21f0909b562b383",
+    "date": "2026-12-21"
   },
   "blog/inventory-management-software-development/index.html": {
     "hash": "4b91873086aa7e8c",
@@ -427,6 +427,10 @@
     "hash": "8aa3c3df64e5b450",
     "date": "2026-12-06"
   },
+  "blog/mvp-success-metrics/index.html": {
+    "hash": "6022d46d1351bdc0",
+    "date": "2026-12-21"
+  },
   "blog/mvp-vs-prototype-vs-proof-of-concept/index.html": {
     "hash": "8eab37dbfbb59982",
     "date": "2026-11-22"
@@ -468,52 +472,52 @@
     "date": "2026-11-22"
   },
   "blog/page/10/index.html": {
-    "hash": "052627d24b9023e0",
-    "date": "2026-12-20"
+    "hash": "c49d5d759f02912e",
+    "date": "2026-12-21"
   },
   "blog/page/11/index.html": {
-    "hash": "5fc4b7d8677bd633",
-    "date": "2026-12-20"
+    "hash": "458df584a4173f7d",
+    "date": "2026-12-21"
   },
   "blog/page/12/index.html": {
-    "hash": "727180738407fd34",
-    "date": "2026-12-20"
+    "hash": "779f642fe7da2134",
+    "date": "2026-12-21"
   },
   "blog/page/13/index.html": {
-    "hash": "544ecf5c00ab5e6d",
-    "date": "2026-12-20"
+    "hash": "5d6253949fc915c4",
+    "date": "2026-12-21"
   },
   "blog/page/2/index.html": {
-    "hash": "b402fdf58ea3b414",
-    "date": "2026-12-20"
+    "hash": "4b61b299aa38dda9",
+    "date": "2026-12-21"
   },
   "blog/page/3/index.html": {
-    "hash": "1f92ec4115d211a7",
-    "date": "2026-12-20"
+    "hash": "4ff2f56b5e5a8b41",
+    "date": "2026-12-21"
   },
   "blog/page/4/index.html": {
-    "hash": "383ff033c7ec9a9f",
-    "date": "2026-12-20"
+    "hash": "e9210bb6f3c9566a",
+    "date": "2026-12-21"
   },
   "blog/page/5/index.html": {
-    "hash": "f986f4c925ef634a",
-    "date": "2026-12-20"
+    "hash": "b0214d3c9b1e6634",
+    "date": "2026-12-21"
   },
   "blog/page/6/index.html": {
-    "hash": "72564f83053a2ed3",
-    "date": "2026-12-20"
+    "hash": "a217346c579e895d",
+    "date": "2026-12-21"
   },
   "blog/page/7/index.html": {
-    "hash": "24de4841d56d4cd2",
-    "date": "2026-12-20"
+    "hash": "5062af244eb4afe2",
+    "date": "2026-12-21"
   },
   "blog/page/8/index.html": {
-    "hash": "c903180c6e454fa6",
-    "date": "2026-12-20"
+    "hash": "66e68e7a3e376d81",
+    "date": "2026-12-21"
   },
   "blog/page/9/index.html": {
-    "hash": "65822a59429f789f",
-    "date": "2026-12-20"
+    "hash": "a716d583af56c480",
+    "date": "2026-12-21"
   },
   "blog/paid-pilot-project-before-hiring-a-development-team/index.html": {
     "hash": "2ddb702b29b66be2",
@@ -736,40 +740,40 @@
     "date": "2026-12-06"
   },
   "blog/topic/ai/index.html": {
-    "hash": "10418842cd05f664",
-    "date": "2026-12-20"
+    "hash": "00b81a0ed3db0a24",
+    "date": "2026-12-21"
   },
   "blog/topic/careers/index.html": {
-    "hash": "82b323b1b7cba553",
-    "date": "2026-12-20"
+    "hash": "4aece8776df0bf02",
+    "date": "2026-12-21"
   },
   "blog/topic/cost-and-hiring/index.html": {
-    "hash": "e554a63aba373bc1",
-    "date": "2026-12-20"
+    "hash": "ea201e372d4f1348",
+    "date": "2026-12-21"
   },
   "blog/topic/industries/index.html": {
-    "hash": "b15793e82e2fa2fd",
-    "date": "2026-12-20"
+    "hash": "132967781b503e42",
+    "date": "2026-12-21"
   },
   "blog/topic/mobile/index.html": {
-    "hash": "099a06482f8c4fb4",
-    "date": "2026-12-20"
+    "hash": "b5951354b4acc57b",
+    "date": "2026-12-21"
   },
   "blog/topic/news/index.html": {
-    "hash": "48fc9bf5188f1a1c",
-    "date": "2026-12-20"
+    "hash": "a4ecc5ca5b67ea77",
+    "date": "2026-12-21"
   },
   "blog/topic/product/index.html": {
-    "hash": "6c2ebf06878e31ec",
-    "date": "2026-12-20"
+    "hash": "5a19e6aaef3b4629",
+    "date": "2026-12-21"
   },
   "blog/topic/software-and-cloud/index.html": {
-    "hash": "ded9705397061e1e",
-    "date": "2026-12-20"
+    "hash": "b7e0d45d4715ed88",
+    "date": "2026-12-21"
   },
   "blog/topic/top-companies/index.html": {
-    "hash": "e51b21923d551fe3",
-    "date": "2026-12-20"
+    "hash": "637c39d87a816a88",
+    "date": "2026-12-21"
   },
   "blog/ui-ux-designer-portfolio-tips/index.html": {
     "hash": "58ece02321f1dc5f",
@@ -940,8 +944,8 @@
     "date": "2026-12-06"
   },
   "index.html": {
-    "hash": "e78188c012f6303c",
-    "date": "2026-12-20"
+    "hash": "d661c6d5e20566ee",
+    "date": "2026-12-21"
   },
   "industries/agriculture/index.html": {
     "hash": "8a3bd5cbe6537709",
