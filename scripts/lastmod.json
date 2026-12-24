@@ -384,8 +384,8 @@
     "date": "2026-12-06"
   },
   "blog/index.html": {
-    "hash": "e7f216a06c421efc",
-    "date": "2026-12-23"
+    "hash": "6f31afb4137f5dce",
+    "date": "2026-12-24"
   },
   "blog/inventory-management-software-development/index.html": {
     "hash": "4b91873086aa7e8c",
@@ -480,52 +480,56 @@
     "date": "2026-11-22"
   },
   "blog/page/10/index.html": {
-    "hash": "a894c78f80d59f49",
-    "date": "2026-12-23"
+    "hash": "9f2e2f9d5c2be48e",
+    "date": "2026-12-24"
   },
   "blog/page/11/index.html": {
-    "hash": "266393b285176ab9",
-    "date": "2026-12-23"
+    "hash": "34224200282f0710",
+    "date": "2026-12-24"
   },
   "blog/page/12/index.html": {
-    "hash": "c101e4a691d21041",
-    "date": "2026-12-23"
+    "hash": "c5d7490152f70793",
+    "date": "2026-12-24"
   },
   "blog/page/13/index.html": {
-    "hash": "91da51f781469e38",
-    "date": "2026-12-23"
+    "hash": "00256d2955305bcd",
+    "date": "2026-12-24"
+  },
+  "blog/page/14/index.html": {
+    "hash": "4815e3ec527682dd",
+    "date": "2026-12-24"
   },
   "blog/page/2/index.html": {
-    "hash": "dd49f261a8aca45d",
-    "date": "2026-12-23"
+    "hash": "64659bd378059d27",
+    "date": "2026-12-24"
   },
   "blog/page/3/index.html": {
-    "hash": "74764fe379c6bebb",
-    "date": "2026-12-23"
+    "hash": "98841dff6d63bde4",
+    "date": "2026-12-24"
   },
   "blog/page/4/index.html": {
-    "hash": "3065c5cf0bebc6fb",
-    "date": "2026-12-23"
+    "hash": "48b81081a3f1f9de",
+    "date": "2026-12-24"
   },
   "blog/page/5/index.html": {
-    "hash": "b69e93d4265bbe53",
-    "date": "2026-12-23"
+    "hash": "aa786e644a957a20",
+    "date": "2026-12-24"
   },
   "blog/page/6/index.html": {
-    "hash": "f90944c3d992f86f",
-    "date": "2026-12-23"
+    "hash": "b098edad2c19048a",
+    "date": "2026-12-24"
   },
   "blog/page/7/index.html": {
-    "hash": "d472a4d2b018841a",
-    "date": "2026-12-23"
+    "hash": "28317e8306885ee1",
+    "date": "2026-12-24"
   },
   "blog/page/8/index.html": {
-    "hash": "32732cf5f3545c71",
-    "date": "2026-12-23"
+    "hash": "570978a4dfdb9bdf",
+    "date": "2026-12-24"
   },
   "blog/page/9/index.html": {
-    "hash": "0ab2b049930fc9b6",
-    "date": "2026-12-23"
+    "hash": "1d763bce5c245d72",
+    "date": "2026-12-24"
   },
   "blog/paid-pilot-project-before-hiring-a-development-team/index.html": {
     "hash": "2ddb702b29b66be2",
@@ -748,40 +752,40 @@
     "date": "2026-12-06"
   },
   "blog/topic/ai/index.html": {
-    "hash": "9bd1824af6883dac",
-    "date": "2026-12-23"
+    "hash": "7c6848473378a8fa",
+    "date": "2026-12-24"
   },
   "blog/topic/careers/index.html": {
-    "hash": "0c8af5888ce4ab2c",
-    "date": "2026-12-23"
+    "hash": "92c601dc7800ad0c",
+    "date": "2026-12-24"
   },
   "blog/topic/cost-and-hiring/index.html": {
-    "hash": "d6335fa8702abc5e",
-    "date": "2026-12-23"
+    "hash": "e9b4eedbcddb5faa",
+    "date": "2026-12-24"
   },
   "blog/topic/industries/index.html": {
-    "hash": "f20892c528944758",
-    "date": "2026-12-23"
+    "hash": "093048f2c8ff3175",
+    "date": "2026-12-24"
   },
   "blog/topic/mobile/index.html": {
-    "hash": "b18950c32172eaec",
-    "date": "2026-12-23"
+    "hash": "d05a018a69d59aeb",
+    "date": "2026-12-24"
   },
   "blog/topic/news/index.html": {
-    "hash": "7c1e2e97673f873b",
-    "date": "2026-12-23"
+    "hash": "30aebca62f25dcd4",
+    "date": "2026-12-24"
   },
   "blog/topic/product/index.html": {
-    "hash": "d7bf15d98ef3142e",
-    "date": "2026-12-23"
+    "hash": "e932ffd4ecad4b24",
+    "date": "2026-12-24"
   },
   "blog/topic/software-and-cloud/index.html": {
-    "hash": "456e1d56a767a1af",
-    "date": "2026-12-23"
+    "hash": "753a78449546e8fa",
+    "date": "2026-12-24"
   },
   "blog/topic/top-companies/index.html": {
-    "hash": "cdabed9231ef97c2",
-    "date": "2026-12-23"
+    "hash": "1bf0d7708adb142b",
+    "date": "2026-12-24"
   },
   "blog/ui-ux-designer-portfolio-tips/index.html": {
     "hash": "58ece02321f1dc5f",
@@ -834,6 +838,10 @@
   "blog/whatsapp-business-api-guide/index.html": {
     "hash": "1beb63e75d6a68dd",
     "date": "2026-12-06"
+  },
+  "blog/white-label-app-vs-custom-app/index.html": {
+    "hash": "585cd656bef6f0a6",
+    "date": "2026-12-24"
   },
   "blog/who-owns-the-code-when-you-hire-a-developer/index.html": {
     "hash": "69858ce6580ce25a",
@@ -952,8 +960,8 @@
     "date": "2026-12-06"
   },
   "index.html": {
-    "hash": "b0682b36ab907437",
-    "date": "2026-12-23"
+    "hash": "96db4a070c2fed17",
+    "date": "2026-12-24"
   },
   "industries/agriculture/index.html": {
     "hash": "8a3bd5cbe6537709",

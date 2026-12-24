@@ -204,6 +204,7 @@ function doodle(name, cls = 'doodle', tone = toneOf(name)) {
 
 // ---- blog cover scenes: a main doodle and a smaller supporting one on a soft panel (480 x 300 canvas)
 const BLOG_ART = {
+  'white-label-app-vs-custom-app': ['layers', 'mobile', 'sky'],
   'nda-for-app-development': ['prd', 'mobile-security', 'peach'],
   'hire-development-team-in-india-from-saudi-arabia': ['remote', 'prd', 'sun'],
   'mvp-success-metrics': ['metrics', 'prd', 'sun'],
