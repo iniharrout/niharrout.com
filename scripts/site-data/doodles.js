@@ -204,6 +204,16 @@ function doodle(name, cls = 'doodle', tone = toneOf(name)) {
 
 // ---- blog cover scenes: a main doodle and a smaller supporting one on a soft panel (480 x 300 canvas)
 const BLOG_ART = {
+  'how-to-build-a-grocery-delivery-app': ['ecommerce', 'logistics', 'sun'],
+  'how-to-build-a-doctor-appointment-booking-app': ['healthcare', 'calendar', 'sky'],
+  'how-to-build-a-social-media-app': ['social', 'chat', 'peach'],
+  'how-to-build-a-video-streaming-app': ['media', 'cloud', 'sky'],
+  'how-to-build-a-matrimony-app': ['social', 'check', 'peach'],
+  'how-to-build-a-digital-wallet-app': ['finance', 'mobile-security', 'sun'],
+  'how-to-build-a-courier-delivery-app': ['logistics', 'on-demand', 'sky'],
+  'restaurant-management-software-development': ['restaurant', 'dashboard', 'sun'],
+  'how-to-build-a-pos-system': ['ecommerce', 'dashboard', 'peach'],
+  'how-to-build-a-learning-management-system': ['education', 'portal', 'sky'],
   'software-development-payment-schedule': ['pricing', 'roadmap', 'sky'],
   'how-to-plan-your-2027-software-roadmap': ['journey', 'prd', 'sun'],
   'ai-readiness-checklist': ['ai', 'check', 'peach'],
