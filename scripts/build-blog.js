@@ -15,6 +15,14 @@ const path = require('path');
 const ROOT = path.resolve(__dirname, '..');
 const SITE = 'https://www.niharrout.com';
 const ORDER = [
+  'how-to-build-a-pharmacy-delivery-app',
+  'how-to-build-a-laundry-app',
+  'how-to-build-a-bus-booking-app',
+  'how-to-build-a-chat-app',
+  'clinic-management-software-development',
+  'property-management-software-development',
+  'warehouse-management-system-development',
+  'ai-customer-support-automation',
   'how-to-build-a-grocery-delivery-app',
   'how-to-build-a-doctor-appointment-booking-app',
   'how-to-build-a-social-media-app',
