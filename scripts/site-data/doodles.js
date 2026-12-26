@@ -204,6 +204,7 @@ function doodle(name, cls = 'doodle', tone = toneOf(name)) {
 
 // ---- blog cover scenes: a main doodle and a smaller supporting one on a soft panel (480 x 300 canvas)
 const BLOG_ART = {
+  'software-development-payment-schedule': ['pricing', 'roadmap', 'sky'],
   'how-to-plan-your-2027-software-roadmap': ['journey', 'prd', 'sun'],
   'ai-readiness-checklist': ['ai', 'check', 'peach'],
   'white-label-app-vs-custom-app': ['layers', 'mobile', 'sky'],
