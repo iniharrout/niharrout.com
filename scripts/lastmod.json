@@ -39,6 +39,10 @@
     "hash": "f6f653a88b9c2b31",
     "date": "2026-11-23"
   },
+  "blog/ai-lead-qualification-for-sales/index.html": {
+    "hash": "4dcf303286e57e78",
+    "date": "2026-12-26"
+  },
   "blog/ai-proof-of-concept/index.html": {
     "hash": "57a6b38aef3118c3",
     "date": "2026-11-22"
@@ -79,6 +83,10 @@
     "hash": "adfb5925548cd83d",
     "date": "2026-11-22"
   },
+  "blog/billing-and-invoicing-software-development/index.html": {
+    "hash": "68223df38ea882f3",
+    "date": "2026-12-26"
+  },
   "blog/clinic-management-software-development/index.html": {
     "hash": "981774cce8366ca0",
     "date": "2026-12-26"
@@ -98,6 +106,10 @@
   "blog/custom-erp-vs-off-the-shelf-erp/index.html": {
     "hash": "7dd587f33f0e419a",
     "date": "2026-11-22"
+  },
+  "blog/customer-portal-development/index.html": {
+    "hash": "7160450cc1d8fb97",
+    "date": "2026-12-26"
   },
   "blog/dedicated-development-team/index.html": {
     "hash": "3618b2938988dd31",
@@ -231,6 +243,10 @@
     "hash": "9d5c9e919fef808f",
     "date": "2026-12-26"
   },
+  "blog/how-to-build-a-classifieds-app/index.html": {
+    "hash": "b5d6c3fd8d122b04",
+    "date": "2026-12-26"
+  },
   "blog/how-to-build-a-courier-delivery-app/index.html": {
     "hash": "a1956cae7a6d4c30",
     "date": "2026-12-26"
@@ -287,6 +303,10 @@
     "hash": "42eb85e402503649",
     "date": "2026-12-26"
   },
+  "blog/how-to-build-a-loan-lending-app/index.html": {
+    "hash": "87559e16dc802e83",
+    "date": "2026-12-26"
+  },
   "blog/how-to-build-a-matrimony-app/index.html": {
     "hash": "bf23ff47cb6dc44d",
     "date": "2026-12-26"
@@ -330,6 +350,14 @@
   "blog/how-to-build-a-telemedicine-app/index.html": {
     "hash": "a705a11ceee24b2a",
     "date": "2026-12-06"
+  },
+  "blog/how-to-build-a-truck-booking-app/index.html": {
+    "hash": "41d666c297c17996",
+    "date": "2026-12-26"
+  },
+  "blog/how-to-build-a-tutor-booking-app/index.html": {
+    "hash": "b72727f61cd79716",
+    "date": "2026-12-26"
   },
   "blog/how-to-build-a-video-streaming-app/index.html": {
     "hash": "66ba22db95570745",
@@ -452,7 +480,7 @@
     "date": "2026-12-06"
   },
   "blog/index.html": {
-    "hash": "dd96500a874b9c39",
+    "hash": "6e5e8632ff2e6f72",
     "date": "2026-12-26"
   },
   "blog/inventory-management-software-development/index.html": {
@@ -548,59 +576,63 @@
     "date": "2026-11-22"
   },
   "blog/page/10/index.html": {
-    "hash": "ec2c4ed49b40968f",
+    "hash": "afe6cb49271f2028",
     "date": "2026-12-26"
   },
   "blog/page/11/index.html": {
-    "hash": "1681d39d3fb9b7c0",
+    "hash": "c27591f817ded2ee",
     "date": "2026-12-26"
   },
   "blog/page/12/index.html": {
-    "hash": "86bcf29ed7d824e6",
+    "hash": "118bd9ef1b5ee350",
     "date": "2026-12-26"
   },
   "blog/page/13/index.html": {
-    "hash": "7ede4807e9fb45fe",
+    "hash": "5df320187a053032",
     "date": "2026-12-26"
   },
   "blog/page/14/index.html": {
-    "hash": "dfc209b33cd6b700",
+    "hash": "adee9cd2a85fa654",
     "date": "2026-12-26"
   },
   "blog/page/15/index.html": {
-    "hash": "7255013f801e8540",
+    "hash": "55c83a08960db1f8",
+    "date": "2026-12-26"
+  },
+  "blog/page/16/index.html": {
+    "hash": "6ffa77a912579185",
     "date": "2026-12-26"
   },
   "blog/page/2/index.html": {
-    "hash": "30864bdc4d2124f3",
+    "hash": "f6950343529a62d0",
     "date": "2026-12-26"
   },
   "blog/page/3/index.html": {
-    "hash": "7d2594043fbde308",
+    "hash": "416ba838eba459b1",
     "date": "2026-12-26"
   },
   "blog/page/4/index.html": {
-    "hash": "5339843cc704a476",
+    "hash": "204574b796e0df08",
     "date": "2026-12-26"
   },
   "blog/page/5/index.html": {
-    "hash": "139fefd255a5c5de",
+    "hash": "d56b3070e6c2c39b",
     "date": "2026-12-26"
   },
   "blog/page/6/index.html": {
-    "hash": "278a0af95494d520",
+    "hash": "89d91ed56f5ae574",
     "date": "2026-12-26"
   },
   "blog/page/7/index.html": {
-    "hash": "97f6e6432577afa9",
+    "hash": "ebbedd6a4b74dc17",
     "date": "2026-12-26"
   },
   "blog/page/8/index.html": {
-    "hash": "7782be097151a348",
+    "hash": "7c99691444cf9ed5",
     "date": "2026-12-26"
   },
   "blog/page/9/index.html": {
-    "hash": "761c9f95c828fe1b",
+    "hash": "19be15f10be7e1aa",
     "date": "2026-12-26"
   },
   "blog/paid-pilot-project-before-hiring-a-development-team/index.html": {
@@ -836,39 +868,43 @@
     "date": "2026-12-06"
   },
   "blog/topic/ai/index.html": {
-    "hash": "8ed7eb777fbb227c",
+    "hash": "4475a22d44d9cb03",
     "date": "2026-12-26"
   },
   "blog/topic/careers/index.html": {
-    "hash": "30358bc0d981161f",
+    "hash": "ce097bcb5d9d02d6",
     "date": "2026-12-26"
   },
   "blog/topic/cost-and-hiring/index.html": {
-    "hash": "f4cbadc023bc9eab",
+    "hash": "4ef2ea18f5899cb2",
     "date": "2026-12-26"
   },
   "blog/topic/industries/index.html": {
-    "hash": "769dd9e7b98ba88e",
+    "hash": "a8a579f4302c9326",
     "date": "2026-12-26"
   },
   "blog/topic/mobile/index.html": {
-    "hash": "06d26f3c38a6df5a",
+    "hash": "f069f84a09d1b9bf",
     "date": "2026-12-26"
   },
   "blog/topic/news/index.html": {
-    "hash": "ed6a7b4b8af35451",
+    "hash": "8fcb088db54662b7",
     "date": "2026-12-26"
   },
   "blog/topic/product/index.html": {
-    "hash": "9c845afed65364ef",
+    "hash": "45a78fddc08d7fb6",
     "date": "2026-12-26"
   },
   "blog/topic/software-and-cloud/index.html": {
-    "hash": "025e7ec9911afc87",
+    "hash": "7002ca0ad24e7ce8",
     "date": "2026-12-26"
   },
   "blog/topic/top-companies/index.html": {
-    "hash": "04c4c2f291a895ec",
+    "hash": "18a336ce934533fb",
+    "date": "2026-12-26"
+  },
+  "blog/transport-management-system-development/index.html": {
+    "hash": "8daab43b9e82c028",
     "date": "2026-12-26"
   },
   "blog/ui-ux-designer-portfolio-tips/index.html": {
@@ -1048,7 +1084,7 @@
     "date": "2026-12-06"
   },
   "index.html": {
-    "hash": "209f0c7af0e63620",
+    "hash": "6a8aa7aa8ab2bfc1",
     "date": "2026-12-26"
   },
   "industries/agriculture/index.html": {
