@@ -204,6 +204,7 @@ function doodle(name, cls = 'doodle', tone = toneOf(name)) {
 
 // ---- blog cover scenes: a main doodle and a smaller supporting one on a soft panel (480 x 300 canvas)
 const BLOG_ART = {
+  'how-to-convert-a-website-into-an-app': ['web', 'mobile', 'peach'],
   'software-company-reference-check': ['call', 'check', 'sky'],
   'how-to-build-a-loan-lending-app': ['finance', 'check', 'sun'],
   'how-to-build-a-classifieds-app': ['ecommerce', 'social', 'sky'],
